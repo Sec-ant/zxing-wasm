@@ -32,10 +32,10 @@ fast:
     sequenceId: ""
     lineCount: 0
     symbol:
-      data: 1eb6243
+      data: f55dfb4
       width: 153
       height: 153
-    extra: '{"DataMask":3,"UEC":0.28,"Version":"34","ECLevel":"M"}'
+    extra: '{"DataMask":3,"UEC":0.21,"Version":"34","ECLevel":"M"}'
     version: "34"
     readerInit: false
     ecLevel: M
@@ -193,10 +193,10 @@ slow:
     sequenceId: ""
     lineCount: 0
     symbol:
-      data: 1eb6243
+      data: f55dfb4
       width: 153
       height: 153
-    extra: '{"DataMask":3,"UEC":0.28,"Version":"34","ECLevel":"M"}'
+    extra: '{"DataMask":3,"UEC":0.21,"Version":"34","ECLevel":"M"}'
     version: "34"
     readerInit: false
     ecLevel: M

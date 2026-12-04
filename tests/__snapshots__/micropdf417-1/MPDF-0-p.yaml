@@ -15,12 +15,12 @@ fast:
         y: 16
       topRight:
         x: 349
-        y: 40
+        y: 39
       bottomRight:
-        x: 319
-        y: 117
+        x: 320
+        y: 116
       bottomLeft:
-        x: 15
+        x: 16
         y: 107
     rotation: 3
     orientation: 3
@@ -56,12 +56,12 @@ fast:
         y: 115
       topRight:
         x: 6
-        y: 91
+        y: 92
       bottomRight:
-        x: 36
-        y: 14
+        x: 35
+        y: 15
       bottomLeft:
-        x: 340
+        x: 339
         y: 24
     rotation: -177
     orientation: -177
@@ -94,16 +94,16 @@ slow:
     hasECI: true
     position:
       topLeft:
-        x: 20
+        x: 18
         y: 15
       topRight:
-        x: 349
-        y: 40
+        x: 347
+        y: 41
       bottomRight:
-        x: 320
-        y: 118
+        x: 319
+        y: 116
       bottomLeft:
-        x: 17
+        x: 15
         y: 107
     rotation: 3
     orientation: 3
@@ -135,16 +135,16 @@ slow:
     position:
       topLeft:
         x: 116
-        y: 20
+        y: 18
       topRight:
-        x: 91
-        y: 349
+        x: 90
+        y: 347
       bottomRight:
-        x: 13
-        y: 320
+        x: 15
+        y: 319
       bottomLeft:
         x: 24
-        y: 17
+        y: 15
     rotation: 93
     orientation: 93
     isMirrored: false
@@ -174,16 +174,16 @@ slow:
     hasECI: true
     position:
       topLeft:
-        x: 335
+        x: 338
         y: 116
       topRight:
-        x: 6
-        y: 91
+        x: 9
+        y: 89
       bottomRight:
-        x: 35
-        y: 13
+        x: 37
+        y: 15
       bottomLeft:
-        x: 338
+        x: 341
         y: 24
     rotation: -177
     orientation: -177
@@ -215,16 +215,16 @@ slow:
     position:
       topLeft:
         x: 15
-        y: 335
+        y: 338
       topRight:
-        x: 40
-        y: 6
+        x: 42
+        y: 9
       bottomRight:
-        x: 118
-        y: 35
+        x: 116
+        y: 37
       bottomLeft:
         x: 107
-        y: 338
+        y: 341
     rotation: -87
     orientation: -87
     isMirrored: false
@@ -255,16 +255,16 @@ pure:
     hasECI: true
     position:
       topLeft:
-        x: 20
+        x: 18
         y: 15
       topRight:
-        x: 349
-        y: 40
+        x: 347
+        y: 41
       bottomRight:
-        x: 320
-        y: 118
+        x: 319
+        y: 116
       bottomLeft:
-        x: 17
+        x: 15
         y: 107
     rotation: 3
     orientation: 3

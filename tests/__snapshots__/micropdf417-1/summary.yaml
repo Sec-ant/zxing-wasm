@@ -2,12 +2,7 @@ total: 11
 passAll: 0
 passSome: 11
 fast:
-  "0":
-    failures: 1
-    undetected:
-      total: 1
-      images:
-        - 4x6-thick-1!f.webp
+  "0": {}
   "90":
     failures: 11
     undetected:
@@ -18,18 +13,13 @@ fast:
         - 1x20-rot+35.webp
         - 1x20.webp
         - 2x20.webp
-        - 4x6-thick-1!f.webp
+        - 4x6-thick-1.webp
         - MPDF-0-p.png
         - MPDF-0-q.png
         - MPDF-0.png
         - MPDF-1.webp
         - MPDF-2.webp
-  "180":
-    failures: 1
-    undetected:
-      total: 1
-      images:
-        - 4x6-thick-1!f.webp
+  "180": {}
   "270":
     failures: 11
     undetected:
@@ -40,7 +30,7 @@ fast:
         - 1x20-rot+35.webp
         - 1x20.webp
         - 2x20.webp
-        - 4x6-thick-1!f.webp
+        - 4x6-thick-1.webp
         - MPDF-0-p.png
         - MPDF-0-q.png
         - MPDF-0.png

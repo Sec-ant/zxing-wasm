@@ -1,0 +1,324 @@
+fast:
+  "0":
+    isValid: true
+    error: ""
+    format: QRCode
+    symbology: QRCode
+    bytes: 7086c1d
+    bytesECI: d748e78
+    text: https://example.com/test-qr-regression-0123456789abcdefghijklmnopqrstuvwxy
+    contentType: Text
+    hasECI: false
+    position:
+      topLeft:
+        x: 12
+        y: 11
+      topRight:
+        x: 160
+        y: 13
+      bottomRight:
+        x: 160
+        y: 160
+      bottomLeft:
+        x: 13
+        y: 160
+    rotation: 0
+    orientation: 0
+    isMirrored: false
+    isInverted: false
+    symbologyIdentifier: "]Q1"
+    sequenceSize: -1
+    sequenceIndex: -1
+    sequenceId: ""
+    lineCount: 0
+    symbol:
+      data: c706acb
+      width: 37
+      height: 37
+    extra: '{"DataMask":6,"UEC":0.33,"Version":"5","ECLevel":"M"}'
+    version: "5"
+    readerInit: false
+    ecLevel: M
+  "90":
+    isValid: true
+    error: ""
+    format: QRCode
+    symbology: QRCode
+    bytes: 7086c1d
+    bytesECI: d748e78
+    text: https://example.com/test-qr-regression-0123456789abcdefghijklmnopqrstuvwxy
+    contentType: Text
+    hasECI: false
+    position:
+      topLeft:
+        x: 164
+        y: 12
+      topRight:
+        x: 162
+        y: 160
+      bottomRight:
+        x: 15
+        y: 160
+      bottomLeft:
+        x: 15
+        y: 13
+    rotation: 90
+    orientation: 90
+    isMirrored: false
+    isInverted: false
+    symbologyIdentifier: "]Q1"
+    sequenceSize: -1
+    sequenceIndex: -1
+    sequenceId: ""
+    lineCount: 0
+    symbol:
+      data: c706acb
+      width: 37
+      height: 37
+    extra: '{"DataMask":6,"UEC":0.33,"Version":"5","ECLevel":"M"}'
+    version: "5"
+    readerInit: false
+    ecLevel: M
+  "180":
+    isValid: true
+    error: ""
+    format: QRCode
+    symbology: QRCode
+    bytes: 7086c1d
+    bytesECI: d748e78
+    text: https://example.com/test-qr-regression-0123456789abcdefghijklmnopqrstuvwxy
+    contentType: Text
+    hasECI: false
+    position:
+      topLeft:
+        x: 163
+        y: 164
+      topRight:
+        x: 15
+        y: 162
+      bottomRight:
+        x: 15
+        y: 15
+      bottomLeft:
+        x: 162
+        y: 15
+    rotation: -180
+    orientation: -180
+    isMirrored: false
+    isInverted: false
+    symbologyIdentifier: "]Q1"
+    sequenceSize: -1
+    sequenceIndex: -1
+    sequenceId: ""
+    lineCount: 0
+    symbol:
+      data: c706acb
+      width: 37
+      height: 37
+    extra: '{"DataMask":6,"UEC":0.33,"Version":"5","ECLevel":"M"}'
+    version: "5"
+    readerInit: false
+    ecLevel: M
+  "270":
+    isValid: true
+    error: ""
+    format: QRCode
+    symbology: QRCode
+    bytes: 7086c1d
+    bytesECI: d748e78
+    text: https://example.com/test-qr-regression-0123456789abcdefghijklmnopqrstuvwxy
+    contentType: Text
+    hasECI: false
+    position:
+      topLeft:
+        x: 11
+        y: 163
+      topRight:
+        x: 13
+        y: 15
+      bottomRight:
+        x: 160
+        y: 15
+      bottomLeft:
+        x: 160
+        y: 162
+    rotation: -90
+    orientation: -90
+    isMirrored: false
+    isInverted: false
+    symbologyIdentifier: "]Q1"
+    sequenceSize: -1
+    sequenceIndex: -1
+    sequenceId: ""
+    lineCount: 0
+    symbol:
+      data: c706acb
+      width: 37
+      height: 37
+    extra: '{"DataMask":6,"UEC":0.33,"Version":"5","ECLevel":"M"}'
+    version: "5"
+    readerInit: false
+    ecLevel: M
+slow:
+  "0":
+    isValid: true
+    error: ""
+    format: QRCode
+    symbology: QRCode
+    bytes: 7086c1d
+    bytesECI: d748e78
+    text: https://example.com/test-qr-regression-0123456789abcdefghijklmnopqrstuvwxy
+    contentType: Text
+    hasECI: false
+    position:
+      topLeft:
+        x: 12
+        y: 11
+      topRight:
+        x: 160
+        y: 13
+      bottomRight:
+        x: 160
+        y: 160
+      bottomLeft:
+        x: 13
+        y: 160
+    rotation: 0
+    orientation: 0
+    isMirrored: false
+    isInverted: false
+    symbologyIdentifier: "]Q1"
+    sequenceSize: -1
+    sequenceIndex: -1
+    sequenceId: ""
+    lineCount: 0
+    symbol:
+      data: c706acb
+      width: 37
+      height: 37
+    extra: '{"DataMask":6,"UEC":0.33,"Version":"5","ECLevel":"M"}'
+    version: "5"
+    readerInit: false
+    ecLevel: M
+  "90":
+    isValid: true
+    error: ""
+    format: QRCode
+    symbology: QRCode
+    bytes: 7086c1d
+    bytesECI: d748e78
+    text: https://example.com/test-qr-regression-0123456789abcdefghijklmnopqrstuvwxy
+    contentType: Text
+    hasECI: false
+    position:
+      topLeft:
+        x: 164
+        y: 12
+      topRight:
+        x: 162
+        y: 160
+      bottomRight:
+        x: 15
+        y: 160
+      bottomLeft:
+        x: 15
+        y: 13
+    rotation: 90
+    orientation: 90
+    isMirrored: false
+    isInverted: false
+    symbologyIdentifier: "]Q1"
+    sequenceSize: -1
+    sequenceIndex: -1
+    sequenceId: ""
+    lineCount: 0
+    symbol:
+      data: c706acb
+      width: 37
+      height: 37
+    extra: '{"DataMask":6,"UEC":0.33,"Version":"5","ECLevel":"M"}'
+    version: "5"
+    readerInit: false
+    ecLevel: M
+  "180":
+    isValid: true
+    error: ""
+    format: QRCode
+    symbology: QRCode
+    bytes: 7086c1d
+    bytesECI: d748e78
+    text: https://example.com/test-qr-regression-0123456789abcdefghijklmnopqrstuvwxy
+    contentType: Text
+    hasECI: false
+    position:
+      topLeft:
+        x: 163
+        y: 164
+      topRight:
+        x: 15
+        y: 162
+      bottomRight:
+        x: 15
+        y: 15
+      bottomLeft:
+        x: 162
+        y: 15
+    rotation: -180
+    orientation: -180
+    isMirrored: false
+    isInverted: false
+    symbologyIdentifier: "]Q1"
+    sequenceSize: -1
+    sequenceIndex: -1
+    sequenceId: ""
+    lineCount: 0
+    symbol:
+      data: c706acb
+      width: 37
+      height: 37
+    extra: '{"DataMask":6,"UEC":0.33,"Version":"5","ECLevel":"M"}'
+    version: "5"
+    readerInit: false
+    ecLevel: M
+  "270":
+    isValid: true
+    error: ""
+    format: QRCode
+    symbology: QRCode
+    bytes: 7086c1d
+    bytesECI: d748e78
+    text: https://example.com/test-qr-regression-0123456789abcdefghijklmnopqrstuvwxy
+    contentType: Text
+    hasECI: false
+    position:
+      topLeft:
+        x: 11
+        y: 163
+      topRight:
+        x: 13
+        y: 15
+      bottomRight:
+        x: 160
+        y: 15
+      bottomLeft:
+        x: 160
+        y: 162
+    rotation: -90
+    orientation: -90
+    isMirrored: false
+    isInverted: false
+    symbologyIdentifier: "]Q1"
+    sequenceSize: -1
+    sequenceIndex: -1
+    sequenceId: ""
+    lineCount: 0
+    symbol:
+      data: c706acb
+      width: 37
+      height: 37
+    extra: '{"DataMask":6,"UEC":0.33,"Version":"5","ECLevel":"M"}'
+    version: "5"
+    readerInit: false
+    ecLevel: M
+pure:
+  "0": null

@@ -1,7 +1,85 @@
 fast:
-  "0": null
+  "0":
+    isValid: true
+    error: ""
+    format: MicroPDF417
+    symbology: PDF417
+    bytes: 66ac0d9
+    bytesECI: 179b082
+    text: "124600100004601001"
+    contentType: Text
+    hasECI: false
+    position:
+      topLeft:
+        x: 10
+        y: 7
+      topRight:
+        x: 418
+        y: 5
+      bottomRight:
+        x: 420
+        y: 61
+      bottomLeft:
+        x: 11
+        y: 64
+    rotation: 0
+    orientation: 0
+    isMirrored: false
+    isInverted: false
+    symbologyIdentifier: "]L2"
+    sequenceSize: -1
+    sequenceIndex: -1
+    sequenceId: ""
+    lineCount: 0
+    symbol:
+      data: e3b0c44
+      width: 0
+      height: 0
+    extra: '{"UEC":0.83,"ECLevel":"48%"}'
+    version: ""
+    readerInit: false
+    ecLevel: 48%
   "90": null
-  "180": null
+  "180":
+    isValid: true
+    error: ""
+    format: MicroPDF417
+    symbology: PDF417
+    bytes: 66ac0d9
+    bytesECI: 179b082
+    text: "124600100004601001"
+    contentType: Text
+    hasECI: false
+    position:
+      topLeft:
+        x: 417
+        y: 61
+      topRight:
+        x: 9
+        y: 63
+      bottomRight:
+        x: 7
+        y: 7
+      bottomLeft:
+        x: 416
+        y: 4
+    rotation: 180
+    orientation: 180
+    isMirrored: false
+    isInverted: false
+    symbologyIdentifier: "]L2"
+    sequenceSize: -1
+    sequenceIndex: -1
+    sequenceId: ""
+    lineCount: 0
+    symbol:
+      data: e3b0c44
+      width: 0
+      height: 0
+    extra: '{"UEC":0.83,"ECLevel":"48%"}'
+    version: ""
+    readerInit: false
+    ecLevel: 48%
   "270": null
 slow:
   "0":
@@ -23,9 +101,9 @@ slow:
         y: 6
       bottomRight:
         x: 418
-        y: 59
+        y: 61
       bottomLeft:
-        x: 9
+        x: 10
         y: 64
     rotation: 0
     orientation: 0
@@ -62,11 +140,11 @@ slow:
         x: 62
         y: 417
       bottomRight:
-        x: 9
+        x: 7
         y: 418
       bottomLeft:
         x: 4
-        y: 9
+        y: 10
     rotation: 90
     orientation: 90
     isMirrored: false
@@ -103,9 +181,9 @@ slow:
         y: 62
       bottomRight:
         x: 9
-        y: 9
+        y: 7
       bottomLeft:
-        x: 418
+        x: 417
         y: 4
     rotation: 180
     orientation: 180
@@ -142,11 +220,11 @@ slow:
         x: 6
         y: 10
       bottomRight:
-        x: 59
+        x: 61
         y: 9
       bottomLeft:
         x: 64
-        y: 418
+        y: 417
     rotation: -90
     orientation: -90
     isMirrored: false
@@ -165,4 +243,43 @@ slow:
     readerInit: false
     ecLevel: 48%
 pure:
-  "0": null
+  "0":
+    isValid: true
+    error: ""
+    format: MicroPDF417
+    symbology: PDF417
+    bytes: 66ac0d9
+    bytesECI: 179b082
+    text: "124600100004601001"
+    contentType: Text
+    hasECI: false
+    position:
+      topLeft:
+        x: 8
+        y: 7
+      topRight:
+        x: 417
+        y: 6
+      bottomRight:
+        x: 418
+        y: 61
+      bottomLeft:
+        x: 10
+        y: 64
+    rotation: 0
+    orientation: 0
+    isMirrored: false
+    isInverted: false
+    symbologyIdentifier: "]L2"
+    sequenceSize: -1
+    sequenceIndex: -1
+    sequenceId: ""
+    lineCount: 0
+    symbol:
+      data: e3b0c44
+      width: 0
+      height: 0
+    extra: '{"UEC":0.83,"ECLevel":"48%"}'
+    version: ""
+    readerInit: false
+    ecLevel: 48%

@@ -17,13 +17,13 @@ fast:
         x: 203
         y: 56
       bottomRight:
-        x: 248
-        y: 206
+        x: 250
+        y: 208
       bottomLeft:
         x: 0
-        y: 209
-    rotation: -1
-    orientation: -1
+        y: 208
+    rotation: 0
+    orientation: 0
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]L2"
@@ -58,13 +58,13 @@ fast:
         x: 52
         y: 177
       bottomRight:
-        x: 7
-        y: 27
+        x: 5
+        y: 25
       bottomLeft:
         x: 255
-        y: 24
-    rotation: 179
-    orientation: 179
+        y: 25
+    rotation: 180
+    orientation: 180
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]L2"
@@ -94,19 +94,19 @@ slow:
     hasECI: false
     position:
       topLeft:
-        x: 48
+        x: 49
         y: 58
       topRight:
-        x: 202
+        x: 203
         y: 56
       bottomRight:
-        x: 248
-        y: 205
-      bottomLeft:
-        x: 0
+        x: 251
         y: 209
-    rotation: -1
-    orientation: -1
+      bottomLeft:
+        x: 1
+        y: 208
+    rotation: 0
+    orientation: 0
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]L2"
@@ -135,18 +135,18 @@ slow:
     position:
       topLeft:
         x: 175
-        y: 48
+        y: 49
       topRight:
         x: 177
-        y: 202
+        y: 203
       bottomRight:
-        x: 28
-        y: 248
-      bottomLeft:
         x: 24
-        y: 0
-    rotation: 89
-    orientation: 89
+        y: 251
+      bottomLeft:
+        x: 25
+        y: 1
+    rotation: 90
+    orientation: 90
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]L2"
@@ -174,19 +174,19 @@ slow:
     hasECI: false
     position:
       topLeft:
-        x: 207
+        x: 206
         y: 175
       topRight:
-        x: 53
+        x: 52
         y: 177
       bottomRight:
-        x: 7
-        y: 28
-      bottomLeft:
-        x: 255
+        x: 4
         y: 24
-    rotation: 179
-    orientation: 179
+      bottomLeft:
+        x: 254
+        y: 25
+    rotation: 180
+    orientation: 180
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]L2"
@@ -215,18 +215,18 @@ slow:
     position:
       topLeft:
         x: 58
-        y: 207
+        y: 206
       topRight:
         x: 56
-        y: 53
+        y: 52
       bottomRight:
-        x: 205
-        y: 7
-      bottomLeft:
         x: 209
-        y: 255
-    rotation: -91
-    orientation: -91
+        y: 4
+      bottomLeft:
+        x: 208
+        y: 254
+    rotation: -90
+    orientation: -90
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]L2"
@@ -255,19 +255,19 @@ pure:
     hasECI: false
     position:
       topLeft:
-        x: 48
+        x: 49
         y: 58
       topRight:
-        x: 202
+        x: 203
         y: 56
       bottomRight:
-        x: 248
-        y: 205
-      bottomLeft:
-        x: 0
+        x: 251
         y: 209
-    rotation: -1
-    orientation: -1
+      bottomLeft:
+        x: 1
+        y: 208
+    rotation: 0
+    orientation: 0
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]L2"

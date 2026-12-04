@@ -21,7 +21,7 @@ fast:
         y: 206
       bottomLeft:
         x: 10
-        y: 202
+        y: 203
     rotation: 1
     orientation: 1
     isMirrored: false
@@ -35,7 +35,7 @@ fast:
       data: e3b0c44
       width: 0
       height: 0
-    extra: '{"UEC":0.46,"ECLevel":"28%"}'
+    extra: '{"UEC":0.19,"ECLevel":"28%"}'
     version: ""
     readerInit: false
     ecLevel: 28%
@@ -62,7 +62,7 @@ fast:
         y: 18
       bottomLeft:
         x: 383
-        y: 22
+        y: 21
     rotation: -179
     orientation: -179
     isMirrored: false
@@ -76,7 +76,7 @@ fast:
       data: e3b0c44
       width: 0
       height: 0
-    extra: '{"UEC":0.46,"ECLevel":"28%"}'
+    extra: '{"UEC":0.19,"ECLevel":"28%"}'
     version: ""
     readerInit: false
     ecLevel: 28%
@@ -101,7 +101,7 @@ slow:
         y: 108
       bottomRight:
         x: 133
-        y: 206
+        y: 205
       bottomLeft:
         x: 10
         y: 202
@@ -140,7 +140,7 @@ slow:
         x: 116
         y: 135
       bottomRight:
-        x: 18
+        x: 19
         y: 133
       bottomLeft:
         x: 22
@@ -181,7 +181,7 @@ slow:
         y: 116
       bottomRight:
         x: 260
-        y: 18
+        y: 19
       bottomLeft:
         x: 383
         y: 22
@@ -220,7 +220,7 @@ slow:
         x: 108
         y: 258
       bottomRight:
-        x: 206
+        x: 205
         y: 260
       bottomLeft:
         x: 202
@@ -262,7 +262,7 @@ pure:
         y: 108
       bottomRight:
         x: 133
-        y: 206
+        y: 205
       bottomLeft:
         x: 10
         y: 202
