@@ -187,7 +187,7 @@ importers:
   .:
     dependencies:
       '@types/emscripten':
-        specifier: '>=1.39.4'
+        specifier: '>=1.39.11'
         version: 1.41.6
     devDependencies:
       '@biomejs/biome':

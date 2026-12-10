@@ -88,7 +88,11 @@ describe("zxing/reader", async () => {
       );
 
       await expect(readBarcodes(image)).resolves.toMatchObject([
-        { format: "QRCode", text: "http://en.m.wikipedia.org" },
+        {
+          format: "QRCode",
+          text: "http://en.m.wikipedia.org",
+          isMirrored: false,
+        },
       ]);
     },
   );
