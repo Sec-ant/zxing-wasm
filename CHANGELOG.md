@@ -1,5 +1,11 @@
 # zxing-wasm
 
+## 3.1.9
+
+### Patch Changes
+
+- e1e292c: Update ZXing-C++ to v3.2.2, including PDF417 and QR Code decoding fixes. Restore decoding of top-down BMP images using the upstream stb dependency pin. Support `@types/emscripten` 1.39.11 and later so consumers can share their existing compatible types, including when automatic peer installation is disabled.
+
 ## 3.1.8
 
 ### Patch Changes
