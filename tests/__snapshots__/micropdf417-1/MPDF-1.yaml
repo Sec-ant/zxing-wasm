@@ -11,19 +11,19 @@ fast:
     hasECI: false
     position:
       topLeft:
-        x: 85
-        y: 11
+        x: 87
+        y: 12
       topRight:
-        x: 320
-        y: 46
+        x: 321
+        y: 45
       bottomRight:
         x: 299
-        y: 161
+        y: 165
       bottomLeft:
-        x: 67
+        x: 69
         y: 127
-    rotation: 8
-    orientation: 8
+    rotation: 9
+    orientation: 9
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]L2"
@@ -52,14 +52,14 @@ fast:
     hasECI: false
     position:
       topLeft:
-        x: 270
+        x: 269
         y: 199
       topRight:
-        x: 35
+        x: 34
         y: 163
       bottomRight:
-        x: 57
-        y: 48
+        x: 56
+        y: 45
       bottomLeft:
         x: 287
         y: 83
@@ -94,14 +94,14 @@ slow:
     hasECI: false
     position:
       topLeft:
-        x: 85
+        x: 86
         y: 11
       topRight:
-        x: 320
+        x: 321
         y: 46
       bottomRight:
-        x: 298
-        y: 162
+        x: 299
+        y: 165
       bottomLeft:
         x: 68
         y: 127
@@ -138,9 +138,9 @@ slow:
         y: 86
       topRight:
         x: 163
-        y: 320
+        y: 321
       bottomRight:
-        x: 47
+        x: 45
         y: 298
       bottomLeft:
         x: 83
@@ -177,11 +177,11 @@ slow:
         x: 269
         y: 199
       topRight:
-        x: 35
+        x: 34
         y: 163
       bottomRight:
         x: 56
-        y: 47
+        y: 45
       bottomLeft:
         x: 287
         y: 83
@@ -218,10 +218,10 @@ slow:
         y: 269
       topRight:
         x: 46
-        y: 35
+        y: 34
       bottomRight:
-        x: 162
-        y: 57
+        x: 164
+        y: 56
       bottomLeft:
         x: 127
         y: 287

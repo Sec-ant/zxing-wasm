@@ -80,6 +80,23 @@ describe("zxing/reader", async () => {
     });
   });
 
+  test.each(["top-down", "bottom-up"])(
+    "#433 decodes a %s BMP",
+    async (order) => {
+      const image = await readFile(
+        resolve(import.meta.dirname, `./samples/qrcode/wikipedia-${order}.bmp`),
+      );
+
+      await expect(readBarcodes(image)).resolves.toMatchObject([
+        {
+          format: "QRCode",
+          text: "http://en.m.wikipedia.org",
+          isMirrored: false,
+        },
+      ]);
+    },
+  );
+
   test("#223@barcode-detector", async () => {
     // Simulate old environment without Array.prototype.entries using spyOn
     const entriesSpy = vi

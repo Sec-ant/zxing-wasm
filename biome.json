@@ -13,6 +13,11 @@
   "formatter": {
     "indentStyle": "space"
   },
+  "markdown": {
+    "formatter": {
+      "enabled": false
+    }
+  },
   "linter": {
     "rules": {
       "preset": "recommended",

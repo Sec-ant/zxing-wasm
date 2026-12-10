@@ -1,6 +1,6 @@
-total: 38
+total: 40
 passAll: 4
-passSome: 36
+passSome: 38
 fast:
   "0":
     failures: 5
@@ -73,9 +73,9 @@ slow:
         - 13!.webp
 pure:
   "0":
-    failures: 34
+    failures: 36
     undetected:
-      total: 34
+      total: 36
       images:
         - "#142.webp"
         - "#199b.jpg"
@@ -84,6 +84,8 @@ pure:
         - "#709!f.webp"
         - "#1086.png"
         - "#1132.webp"
+        - "#1207-1.webp"
+        - "#1207-2.webp"
         - "#1314.webp"
         - 4.webp
         - 5.webp

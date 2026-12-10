@@ -1,3 +1,5 @@
+/// <reference types="emscripten" preserve="true" />
+
 import {
   defaultReaderOptions,
   defaultWriterOptions,

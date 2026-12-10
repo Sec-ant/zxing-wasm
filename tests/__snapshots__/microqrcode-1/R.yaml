@@ -1,0 +1,363 @@
+fast:
+  "0":
+    isValid: true
+    error: ""
+    format: MicroQRCode
+    symbology: QRCode
+    bytes: 8c25748
+    bytesECI: "42e5202"
+    text: R
+    contentType: Text
+    hasECI: false
+    position:
+      topLeft:
+        x: 8
+        y: 8
+      topRight:
+        x: 60
+        y: 8
+      bottomRight:
+        x: 60
+        y: 60
+      bottomLeft:
+        x: 8
+        y: 60
+    rotation: 0
+    orientation: 0
+    isMirrored: false
+    isInverted: false
+    symbologyIdentifier: "]Q1"
+    sequenceSize: -1
+    sequenceIndex: -1
+    sequenceId: ""
+    lineCount: 0
+    symbol:
+      data: baee935
+      width: 13
+      height: 13
+    extra: '{"DataMask":1,"UEC":1.00,"Version":"M2","ECLevel":"M"}'
+    version: M2
+    readerInit: false
+    ecLevel: M
+  "90":
+    isValid: true
+    error: ""
+    format: MicroQRCode
+    symbology: QRCode
+    bytes: 8c25748
+    bytesECI: "42e5202"
+    text: R
+    contentType: Text
+    hasECI: false
+    position:
+      topLeft:
+        x: 60
+        y: 8
+      topRight:
+        x: 60
+        y: 60
+      bottomRight:
+        x: 8
+        y: 60
+      bottomLeft:
+        x: 8
+        y: 8
+    rotation: 90
+    orientation: 90
+    isMirrored: false
+    isInverted: false
+    symbologyIdentifier: "]Q1"
+    sequenceSize: -1
+    sequenceIndex: -1
+    sequenceId: ""
+    lineCount: 0
+    symbol:
+      data: baee935
+      width: 13
+      height: 13
+    extra: '{"DataMask":1,"UEC":1.00,"Version":"M2","ECLevel":"M"}'
+    version: M2
+    readerInit: false
+    ecLevel: M
+  "180":
+    isValid: true
+    error: ""
+    format: MicroQRCode
+    symbology: QRCode
+    bytes: 8c25748
+    bytesECI: "42e5202"
+    text: R
+    contentType: Text
+    hasECI: false
+    position:
+      topLeft:
+        x: 60
+        y: 60
+      topRight:
+        x: 8
+        y: 60
+      bottomRight:
+        x: 8
+        y: 8
+      bottomLeft:
+        x: 60
+        y: 8
+    rotation: 180
+    orientation: 180
+    isMirrored: false
+    isInverted: false
+    symbologyIdentifier: "]Q1"
+    sequenceSize: -1
+    sequenceIndex: -1
+    sequenceId: ""
+    lineCount: 0
+    symbol:
+      data: baee935
+      width: 13
+      height: 13
+    extra: '{"DataMask":1,"UEC":1.00,"Version":"M2","ECLevel":"M"}'
+    version: M2
+    readerInit: false
+    ecLevel: M
+  "270":
+    isValid: true
+    error: ""
+    format: MicroQRCode
+    symbology: QRCode
+    bytes: 8c25748
+    bytesECI: "42e5202"
+    text: R
+    contentType: Text
+    hasECI: false
+    position:
+      topLeft:
+        x: 8
+        y: 60
+      topRight:
+        x: 8
+        y: 8
+      bottomRight:
+        x: 60
+        y: 8
+      bottomLeft:
+        x: 60
+        y: 60
+    rotation: -90
+    orientation: -90
+    isMirrored: false
+    isInverted: false
+    symbologyIdentifier: "]Q1"
+    sequenceSize: -1
+    sequenceIndex: -1
+    sequenceId: ""
+    lineCount: 0
+    symbol:
+      data: baee935
+      width: 13
+      height: 13
+    extra: '{"DataMask":1,"UEC":1.00,"Version":"M2","ECLevel":"M"}'
+    version: M2
+    readerInit: false
+    ecLevel: M
+slow:
+  "0":
+    isValid: true
+    error: ""
+    format: MicroQRCode
+    symbology: QRCode
+    bytes: 8c25748
+    bytesECI: "42e5202"
+    text: R
+    contentType: Text
+    hasECI: false
+    position:
+      topLeft:
+        x: 8
+        y: 8
+      topRight:
+        x: 60
+        y: 8
+      bottomRight:
+        x: 60
+        y: 60
+      bottomLeft:
+        x: 8
+        y: 60
+    rotation: 0
+    orientation: 0
+    isMirrored: false
+    isInverted: false
+    symbologyIdentifier: "]Q1"
+    sequenceSize: -1
+    sequenceIndex: -1
+    sequenceId: ""
+    lineCount: 0
+    symbol:
+      data: baee935
+      width: 13
+      height: 13
+    extra: '{"DataMask":1,"UEC":1.00,"Version":"M2","ECLevel":"M"}'
+    version: M2
+    readerInit: false
+    ecLevel: M
+  "90":
+    isValid: true
+    error: ""
+    format: MicroQRCode
+    symbology: QRCode
+    bytes: 8c25748
+    bytesECI: "42e5202"
+    text: R
+    contentType: Text
+    hasECI: false
+    position:
+      topLeft:
+        x: 60
+        y: 8
+      topRight:
+        x: 60
+        y: 60
+      bottomRight:
+        x: 8
+        y: 60
+      bottomLeft:
+        x: 8
+        y: 8
+    rotation: 90
+    orientation: 90
+    isMirrored: false
+    isInverted: false
+    symbologyIdentifier: "]Q1"
+    sequenceSize: -1
+    sequenceIndex: -1
+    sequenceId: ""
+    lineCount: 0
+    symbol:
+      data: baee935
+      width: 13
+      height: 13
+    extra: '{"DataMask":1,"UEC":1.00,"Version":"M2","ECLevel":"M"}'
+    version: M2
+    readerInit: false
+    ecLevel: M
+  "180":
+    isValid: true
+    error: ""
+    format: MicroQRCode
+    symbology: QRCode
+    bytes: 8c25748
+    bytesECI: "42e5202"
+    text: R
+    contentType: Text
+    hasECI: false
+    position:
+      topLeft:
+        x: 60
+        y: 60
+      topRight:
+        x: 8
+        y: 60
+      bottomRight:
+        x: 8
+        y: 8
+      bottomLeft:
+        x: 60
+        y: 8
+    rotation: 180
+    orientation: 180
+    isMirrored: false
+    isInverted: false
+    symbologyIdentifier: "]Q1"
+    sequenceSize: -1
+    sequenceIndex: -1
+    sequenceId: ""
+    lineCount: 0
+    symbol:
+      data: baee935
+      width: 13
+      height: 13
+    extra: '{"DataMask":1,"UEC":1.00,"Version":"M2","ECLevel":"M"}'
+    version: M2
+    readerInit: false
+    ecLevel: M
+  "270":
+    isValid: true
+    error: ""
+    format: MicroQRCode
+    symbology: QRCode
+    bytes: 8c25748
+    bytesECI: "42e5202"
+    text: R
+    contentType: Text
+    hasECI: false
+    position:
+      topLeft:
+        x: 8
+        y: 60
+      topRight:
+        x: 8
+        y: 8
+      bottomRight:
+        x: 60
+        y: 8
+      bottomLeft:
+        x: 60
+        y: 60
+    rotation: -90
+    orientation: -90
+    isMirrored: false
+    isInverted: false
+    symbologyIdentifier: "]Q1"
+    sequenceSize: -1
+    sequenceIndex: -1
+    sequenceId: ""
+    lineCount: 0
+    symbol:
+      data: baee935
+      width: 13
+      height: 13
+    extra: '{"DataMask":1,"UEC":1.00,"Version":"M2","ECLevel":"M"}'
+    version: M2
+    readerInit: false
+    ecLevel: M
+pure:
+  "0":
+    isValid: true
+    error: ""
+    format: MicroQRCode
+    symbology: QRCode
+    bytes: 8c25748
+    bytesECI: "42e5202"
+    text: R
+    contentType: Text
+    hasECI: false
+    position:
+      topLeft:
+        x: 8
+        y: 8
+      topRight:
+        x: 59
+        y: 8
+      bottomRight:
+        x: 59
+        y: 59
+      bottomLeft:
+        x: 8
+        y: 59
+    rotation: 0
+    orientation: 0
+    isMirrored: false
+    isInverted: false
+    symbologyIdentifier: "]Q1"
+    sequenceSize: -1
+    sequenceIndex: -1
+    sequenceId: ""
+    lineCount: 0
+    symbol:
+      data: baee935
+      width: 13
+      height: 13
+    extra: '{"DataMask":1,"UEC":1.00,"Version":"M2","ECLevel":"M"}'
+    version: M2
+    readerInit: false
+    ecLevel: M

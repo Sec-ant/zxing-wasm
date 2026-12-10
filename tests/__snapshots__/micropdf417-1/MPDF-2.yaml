@@ -52,16 +52,16 @@ fast:
     hasECI: false
     position:
       topLeft:
-        x: 319
+        x: 318
         y: 202
       topRight:
         x: 59
         y: 181
       bottomRight:
         x: 70
-        y: 52
+        y: 51
       bottomLeft:
-        x: 330
+        x: 329
         y: 74
     rotation: -175
     orientation: -175
@@ -138,13 +138,13 @@ slow:
         y: 84
       topRight:
         x: 181
-        y: 343
+        y: 344
       bottomRight:
-        x: 52
+        x: 51
         y: 333
       bottomLeft:
         x: 74
-        y: 72
+        y: 73
     rotation: 95
     orientation: 95
     isMirrored: false
@@ -180,8 +180,8 @@ slow:
         x: 59
         y: 181
       bottomRight:
-        x: 70
-        y: 52
+        x: 69
+        y: 51
       bottomLeft:
         x: 329
         y: 74
@@ -220,8 +220,8 @@ slow:
         x: 38
         y: 59
       bottomRight:
-        x: 167
-        y: 70
+        x: 168
+        y: 69
       bottomLeft:
         x: 145
         y: 329

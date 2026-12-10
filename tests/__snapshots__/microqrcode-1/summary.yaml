@@ -1,6 +1,6 @@
-total: 16
-passAll: 9
-passSome: 16
+total: 17
+passAll: 10
+passSome: 17
 fast:
   "0": {}
   "90": {}

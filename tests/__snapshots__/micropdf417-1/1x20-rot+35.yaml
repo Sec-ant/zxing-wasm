@@ -11,16 +11,16 @@ fast:
     hasECI: false
     position:
       topLeft:
-        x: 148
+        x: 149
         y: 30
       topRight:
         x: 307
         y: 139
       bottomRight:
-        x: 192
+        x: 191
         y: 305
       bottomLeft:
-        x: 33
+        x: 34
         y: 195
     rotation: 35
     orientation: 35
@@ -58,10 +58,10 @@ fast:
         x: 36
         y: 200
       bottomRight:
-        x: 151
+        x: 152
         y: 34
       bottomLeft:
-        x: 310
+        x: 309
         y: 144
     rotation: -145
     orientation: -145
@@ -94,19 +94,19 @@ slow:
     hasECI: false
     position:
       topLeft:
-        x: 145
-        y: 36
+        x: 147
+        y: 38
       topRight:
-        x: 312
-        y: 133
+        x: 315
+        y: 134
       bottomRight:
-        x: 196
-        y: 299
+        x: 194
+        y: 308
       bottomLeft:
-        x: 28
-        y: 202
-    rotation: 30
-    orientation: 30
+        x: 36
+        y: 196
+    rotation: 33
+    orientation: 33
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]L2"
@@ -118,7 +118,7 @@ slow:
       data: e3b0c44
       width: 0
       height: 0
-    extra: '{"UEC":0.87,"ECLevel":"38%"}'
+    extra: '{"UEC":1.00,"ECLevel":"38%"}'
     version: ""
     readerInit: false
     ecLevel: 38%
@@ -134,19 +134,19 @@ slow:
     hasECI: false
     position:
       topLeft:
-        x: 303
-        y: 145
+        x: 301
+        y: 147
       topRight:
-        x: 206
-        y: 312
+        x: 205
+        y: 315
       bottomRight:
-        x: 40
-        y: 196
+        x: 31
+        y: 194
       bottomLeft:
-        x: 137
-        y: 28
-    rotation: 120
-    orientation: 120
+        x: 143
+        y: 36
+    rotation: 123
+    orientation: 123
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]L2"
@@ -158,7 +158,7 @@ slow:
       data: e3b0c44
       width: 0
       height: 0
-    extra: '{"UEC":0.87,"ECLevel":"38%"}'
+    extra: '{"UEC":1.00,"ECLevel":"38%"}'
     version: ""
     readerInit: false
     ecLevel: 38%
@@ -174,19 +174,19 @@ slow:
     hasECI: false
     position:
       topLeft:
-        x: 198
-        y: 303
+        x: 196
+        y: 301
       topRight:
-        x: 31
-        y: 206
+        x: 28
+        y: 205
       bottomRight:
-        x: 147
-        y: 40
+        x: 149
+        y: 31
       bottomLeft:
-        x: 315
-        y: 137
-    rotation: -150
-    orientation: -150
+        x: 307
+        y: 143
+    rotation: -147
+    orientation: -147
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]L2"
@@ -198,7 +198,7 @@ slow:
       data: e3b0c44
       width: 0
       height: 0
-    extra: '{"UEC":0.87,"ECLevel":"38%"}'
+    extra: '{"UEC":1.00,"ECLevel":"38%"}'
     version: ""
     readerInit: false
     ecLevel: 38%
@@ -214,19 +214,19 @@ slow:
     hasECI: false
     position:
       topLeft:
-        x: 36
-        y: 198
+        x: 38
+        y: 196
       topRight:
-        x: 133
-        y: 31
+        x: 134
+        y: 28
       bottomRight:
-        x: 299
-        y: 147
+        x: 308
+        y: 149
       bottomLeft:
-        x: 202
-        y: 315
-    rotation: -60
-    orientation: -60
+        x: 196
+        y: 307
+    rotation: -57
+    orientation: -57
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]L2"
@@ -238,7 +238,7 @@ slow:
       data: e3b0c44
       width: 0
       height: 0
-    extra: '{"UEC":0.87,"ECLevel":"38%"}'
+    extra: '{"UEC":1.00,"ECLevel":"38%"}'
     version: ""
     readerInit: false
     ecLevel: 38%
@@ -255,19 +255,19 @@ pure:
     hasECI: false
     position:
       topLeft:
-        x: 145
-        y: 36
+        x: 147
+        y: 38
       topRight:
-        x: 312
-        y: 133
+        x: 315
+        y: 134
       bottomRight:
-        x: 196
-        y: 299
+        x: 194
+        y: 308
       bottomLeft:
-        x: 28
-        y: 202
-    rotation: 30
-    orientation: 30
+        x: 36
+        y: 196
+    rotation: 33
+    orientation: 33
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]L2"
@@ -279,7 +279,7 @@ pure:
       data: e3b0c44
       width: 0
       height: 0
-    extra: '{"UEC":0.87,"ECLevel":"38%"}'
+    extra: '{"UEC":1.00,"ECLevel":"38%"}'
     version: ""
     readerInit: false
     ecLevel: 38%

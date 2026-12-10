@@ -1,0 +1,324 @@
+fast:
+  "0":
+    isValid: true
+    error: ""
+    format: QRCode
+    symbology: QRCode
+    bytes: 73d5f3a
+    bytesECI: f896aaa
+    text: https://example.com/qmr/repro/zxing-cpp-qr-regression-test-case-0123456789
+    contentType: Text
+    hasECI: false
+    position:
+      topLeft:
+        x: 33
+        y: 27
+      topRight:
+        x: 178
+        y: 30
+      bottomRight:
+        x: 171
+        y: 174
+      bottomLeft:
+        x: 28
+        y: 171
+    rotation: 1
+    orientation: 1
+    isMirrored: false
+    isInverted: false
+    symbologyIdentifier: "]Q1"
+    sequenceSize: -1
+    sequenceIndex: -1
+    sequenceId: ""
+    lineCount: 0
+    symbol:
+      data: f917f4a
+      width: 37
+      height: 37
+    extra: '{"DataMask":6,"UEC":0.75,"Version":"5","ECLevel":"M"}'
+    version: "5"
+    readerInit: false
+    ecLevel: M
+  "90":
+    isValid: true
+    error: ""
+    format: QRCode
+    symbology: QRCode
+    bytes: 73d5f3a
+    bytesECI: f896aaa
+    text: https://example.com/qmr/repro/zxing-cpp-qr-regression-test-case-0123456789
+    contentType: Text
+    hasECI: false
+    position:
+      topLeft:
+        x: 173
+        y: 33
+      topRight:
+        x: 170
+        y: 178
+      bottomRight:
+        x: 26
+        y: 171
+      bottomLeft:
+        x: 29
+        y: 28
+    rotation: 91
+    orientation: 91
+    isMirrored: false
+    isInverted: false
+    symbologyIdentifier: "]Q1"
+    sequenceSize: -1
+    sequenceIndex: -1
+    sequenceId: ""
+    lineCount: 0
+    symbol:
+      data: f917f4a
+      width: 37
+      height: 37
+    extra: '{"DataMask":6,"UEC":0.75,"Version":"5","ECLevel":"M"}'
+    version: "5"
+    readerInit: false
+    ecLevel: M
+  "180":
+    isValid: true
+    error: ""
+    format: QRCode
+    symbology: QRCode
+    bytes: 73d5f3a
+    bytesECI: f896aaa
+    text: https://example.com/qmr/repro/zxing-cpp-qr-regression-test-case-0123456789
+    contentType: Text
+    hasECI: false
+    position:
+      topLeft:
+        x: 167
+        y: 173
+      topRight:
+        x: 22
+        y: 170
+      bottomRight:
+        x: 29
+        y: 26
+      bottomLeft:
+        x: 172
+        y: 29
+    rotation: -179
+    orientation: -179
+    isMirrored: false
+    isInverted: false
+    symbologyIdentifier: "]Q1"
+    sequenceSize: -1
+    sequenceIndex: -1
+    sequenceId: ""
+    lineCount: 0
+    symbol:
+      data: f917f4a
+      width: 37
+      height: 37
+    extra: '{"DataMask":6,"UEC":0.75,"Version":"5","ECLevel":"M"}'
+    version: "5"
+    readerInit: false
+    ecLevel: M
+  "270":
+    isValid: true
+    error: ""
+    format: QRCode
+    symbology: QRCode
+    bytes: 73d5f3a
+    bytesECI: f896aaa
+    text: https://example.com/qmr/repro/zxing-cpp-qr-regression-test-case-0123456789
+    contentType: Text
+    hasECI: false
+    position:
+      topLeft:
+        x: 27
+        y: 167
+      topRight:
+        x: 30
+        y: 22
+      bottomRight:
+        x: 174
+        y: 29
+      bottomLeft:
+        x: 171
+        y: 172
+    rotation: -89
+    orientation: -89
+    isMirrored: false
+    isInverted: false
+    symbologyIdentifier: "]Q1"
+    sequenceSize: -1
+    sequenceIndex: -1
+    sequenceId: ""
+    lineCount: 0
+    symbol:
+      data: f917f4a
+      width: 37
+      height: 37
+    extra: '{"DataMask":6,"UEC":0.75,"Version":"5","ECLevel":"M"}'
+    version: "5"
+    readerInit: false
+    ecLevel: M
+slow:
+  "0":
+    isValid: true
+    error: ""
+    format: QRCode
+    symbology: QRCode
+    bytes: 73d5f3a
+    bytesECI: f896aaa
+    text: https://example.com/qmr/repro/zxing-cpp-qr-regression-test-case-0123456789
+    contentType: Text
+    hasECI: false
+    position:
+      topLeft:
+        x: 33
+        y: 27
+      topRight:
+        x: 178
+        y: 30
+      bottomRight:
+        x: 171
+        y: 174
+      bottomLeft:
+        x: 28
+        y: 171
+    rotation: 1
+    orientation: 1
+    isMirrored: false
+    isInverted: false
+    symbologyIdentifier: "]Q1"
+    sequenceSize: -1
+    sequenceIndex: -1
+    sequenceId: ""
+    lineCount: 0
+    symbol:
+      data: f917f4a
+      width: 37
+      height: 37
+    extra: '{"DataMask":6,"UEC":0.75,"Version":"5","ECLevel":"M"}'
+    version: "5"
+    readerInit: false
+    ecLevel: M
+  "90":
+    isValid: true
+    error: ""
+    format: QRCode
+    symbology: QRCode
+    bytes: 73d5f3a
+    bytesECI: f896aaa
+    text: https://example.com/qmr/repro/zxing-cpp-qr-regression-test-case-0123456789
+    contentType: Text
+    hasECI: false
+    position:
+      topLeft:
+        x: 173
+        y: 33
+      topRight:
+        x: 170
+        y: 178
+      bottomRight:
+        x: 26
+        y: 171
+      bottomLeft:
+        x: 29
+        y: 28
+    rotation: 91
+    orientation: 91
+    isMirrored: false
+    isInverted: false
+    symbologyIdentifier: "]Q1"
+    sequenceSize: -1
+    sequenceIndex: -1
+    sequenceId: ""
+    lineCount: 0
+    symbol:
+      data: f917f4a
+      width: 37
+      height: 37
+    extra: '{"DataMask":6,"UEC":0.75,"Version":"5","ECLevel":"M"}'
+    version: "5"
+    readerInit: false
+    ecLevel: M
+  "180":
+    isValid: true
+    error: ""
+    format: QRCode
+    symbology: QRCode
+    bytes: 73d5f3a
+    bytesECI: f896aaa
+    text: https://example.com/qmr/repro/zxing-cpp-qr-regression-test-case-0123456789
+    contentType: Text
+    hasECI: false
+    position:
+      topLeft:
+        x: 167
+        y: 173
+      topRight:
+        x: 22
+        y: 170
+      bottomRight:
+        x: 29
+        y: 26
+      bottomLeft:
+        x: 172
+        y: 29
+    rotation: -179
+    orientation: -179
+    isMirrored: false
+    isInverted: false
+    symbologyIdentifier: "]Q1"
+    sequenceSize: -1
+    sequenceIndex: -1
+    sequenceId: ""
+    lineCount: 0
+    symbol:
+      data: f917f4a
+      width: 37
+      height: 37
+    extra: '{"DataMask":6,"UEC":0.75,"Version":"5","ECLevel":"M"}'
+    version: "5"
+    readerInit: false
+    ecLevel: M
+  "270":
+    isValid: true
+    error: ""
+    format: QRCode
+    symbology: QRCode
+    bytes: 73d5f3a
+    bytesECI: f896aaa
+    text: https://example.com/qmr/repro/zxing-cpp-qr-regression-test-case-0123456789
+    contentType: Text
+    hasECI: false
+    position:
+      topLeft:
+        x: 27
+        y: 167
+      topRight:
+        x: 30
+        y: 22
+      bottomRight:
+        x: 174
+        y: 29
+      bottomLeft:
+        x: 171
+        y: 172
+    rotation: -89
+    orientation: -89
+    isMirrored: false
+    isInverted: false
+    symbologyIdentifier: "]Q1"
+    sequenceSize: -1
+    sequenceIndex: -1
+    sequenceId: ""
+    lineCount: 0
+    symbol:
+      data: f917f4a
+      width: 37
+      height: 37
+    extra: '{"DataMask":6,"UEC":0.75,"Version":"5","ECLevel":"M"}'
+    version: "5"
+    readerInit: false
+    ecLevel: M
+pure:
+  "0": null
