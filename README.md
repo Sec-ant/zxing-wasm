@@ -12,7 +12,7 @@
 npm i zxing-wasm
 ```
 
-[Supported formats](#supported-barcode-formats) · [Loading WebAssembly](#configuring-wasm-serving) · [Build from source](#build)
+[Supported formats](#supported-barcode-formats) · [Loading WebAssembly](#serving-via-web-or-cdn) · [Build from source](#build)
 
 ## Usage
 
@@ -120,14 +120,16 @@ console.log(writeOutput.symbol); // { data: Uint8ClampedArray, width: number, he
 
 A **symbology** is a family of barcode formats. For example, EAN-13 and UPC-A belong to the EAN/UPC family. A scan reports both the detected format (`result.format`) and its family (`result.symbology`) using canonical names.
 
-| `result.format` | `result.symbology` | `formatToLabel(result.format)` |
-| --------------- | ------------------ | ------------------------------ |
-| `EAN13`         | `EANUPC`           | `EAN-13`                       |
-| `UPCA`          | `EANUPC`           | `UPC-A`                        |
-| `MicroQRCode`   | `QRCode`           | `Micro QR Code`                |
-| `Code128`       | `Code128`          | `Code 128`                     |
+| `format`      | `symbology` | HRI label       |
+| ------------- | ----------- | --------------- |
+| `EAN13`       | `EANUPC`    | `EAN-13`        |
+| `UPCA`        | `EANUPC`    | `UPC-A`         |
+| `MicroQRCode` | `QRCode`    | `Micro QR Code` |
+| `Code128`     | `Code128`   | `Code 128`      |
 
-Use `format` to distinguish variants and `symbology` to group them. The two can be identical. The **HRI label** is the human-readable name of the format for display in a UI. The data encoded in the barcode is available as `result.text` or `result.bytes`.
+Use `format` to distinguish variants and `symbology` to group them. The two can be identical.
+
+Use `formatToLabel(result.format)` to display the **HRI label**, the human-readable name of the format. The data encoded in the barcode is available as `result.text` or `result.bytes`.
 
 ### Format Names Accepted as Input
 
