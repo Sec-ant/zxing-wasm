@@ -8,9 +8,9 @@
 
 ## Supported Barcode Formats
 
-Each barcode format has a **canonical name** (e.g. `QRCode`, `EAN13`) and belongs to a **symbology** (e.g. `EAN13` &rarr; `EANUPC`, `MicroQRCode` &rarr; `QRCode`). A symbology is itself a usable format — passing it to the reader matches that symbology, including any variants in its group.
+A **symbology** is a family of barcode formats. For example, `EAN13` and `UPCA` belong to `EANUPC`. Set `formats: ["EANUPC"]` to scan the whole family or `formats: ["EAN13"]` for EAN-13 alone.
 
-`ReadResult.format` returns the detected format (a variant, or the symbology root if no finer variant was identified). `ReadResult.symbology` always returns the symbology root.
+For an EAN-13 barcode, `ReadResult.format` is `"EAN13"` and `ReadResult.symbology` is `"EANUPC"`. Both fields use canonical names and can be identical (e.g. `"Code128"`).
 
 ### Linear (1D) Barcodes
 
@@ -49,7 +49,7 @@ Each barcode format has a **canonical name** (e.g. `QRCode`, `EAN13`) and belong
 | **_`OtherBarcode`_** |      `Other barcode`       |  ✅  |       |     |            |
 |     `DXFilmEdge`     |       `DX Film Edge`       |  ✅  |  ✅   |     |            |
 
-[^sym]: Rows in **_bold italic_** are symbology roots — they group the variants listed under them, and themselves can be used as a format that matches any of those variants.
+[^sym]: **_Bold italic_** rows name a symbology. Its variants follow in plain type.
 
 </div>
 
@@ -79,11 +79,11 @@ Each barcode format has a **canonical name** (e.g. `QRCode`, `EAN13`) and belong
 
 ### Format Names Accepted as Input
 
-Anywhere a format name is accepted (`ReaderOptions.formats`, `WriterOptions.format`), you can pass:
+`ReaderOptions.formats` takes an array of readable formats. `WriterOptions.format` takes one writable format.
 
-- the **canonical name** from the tables above (e.g. `"QRCode"`, `"Code128"`, `"EAN13"`);
-- the **HRI label** (e.g. `"QR Code"`, `"Code 128"`, `"EAN-13"`) — the separators `-`, `_`, `/` and space are optional and matching is case-insensitive, so `"qr-code"`, `"qr_code"` and `"QRCode"` all resolve to the same format;
-- a **meta-format** name that selects a group of formats (these are never returned as a `ReadResult.format`):
+- **Canonical names** such as `"EAN13"` and `"QRCode"` are accepted by both and returned by the reader.
+- **HRI labels** are human-readable format names accepted by both. For example, `formatToLabel("EAN13")` returns `"EAN-13"`.
+- **Meta-formats** are reader-only filters. For example, `formats: ["AllMatrix"]` selects 2D barcodes. These filters never appear in `ReadResult.format`.
 
   <div align="center">
 
@@ -100,7 +100,9 @@ Anywhere a format name is accepted (`ReaderOptions.formats`, `WriterOptions.form
 
   </div>
 
-- a **deprecated alias** kept for backward compatibility: `"DataBarExpanded"` &rarr; `"DataBarExp"`, `"DataBarLimited"` &rarr; `"DataBarLtd"`, `"Linear-Codes"` &rarr; `"AllLinear"`, `"Matrix-Codes"` &rarr; `"AllMatrix"`, `"Any"` &rarr; `"All"`, `"rMQRCode"` &rarr; `"RMQRCode"`.
+- Legacy aliases: `"DataBarExpanded"` &rarr; `"DataBarExp"`, `"DataBarLimited"` &rarr; `"DataBarLtd"`, `"Linear-Codes"` &rarr; `"AllLinear"`, `"Matrix-Codes"` &rarr; `"AllMatrix"`, `"Any"` &rarr; `"All"`, `"rMQRCode"` &rarr; `"RMQRCode"`.
+
+In TypeScript, use the exact spellings in the tables. At runtime the C++ parser also accepts case variations and ignores `-`, `_`, `/` and spaces in labels.
 
 ## Build
 
@@ -138,7 +140,7 @@ This package exports three subpaths: `full`, `reader`, and `writer`.
 
 ### `zxing-wasm` or `zxing-wasm/full`
 
-These two subpaths provide functions to read and write barcodes. The wasm binary size is ~1.46 MiB.
+Both entry points support reading and writing. The full `.wasm` binary is about 1.38 MiB.
 
 ```ts
 import { readBarcodes, writeBarcode } from "zxing-wasm";
@@ -152,7 +154,7 @@ import { readBarcodes, writeBarcode } from "zxing-wasm/full";
 
 ### `zxing-wasm/reader`
 
-This subpath only provides a function to read barcodes. The wasm binary size is ~1.04 MiB.
+The reader-only `.wasm` binary is about 936 KiB.
 
 ```ts
 import { readBarcodes } from "zxing-wasm/reader";
@@ -160,7 +162,7 @@ import { readBarcodes } from "zxing-wasm/reader";
 
 ### `zxing-wasm/writer`
 
-This subpath only provides a function to write barcodes. The wasm binary size is ~636 KiB.
+The writer-only `.wasm` binary is about 542 KiB.
 
 ```ts
 import { writeBarcode } from "zxing-wasm/writer";
@@ -188,7 +190,7 @@ Apart from ES and CJS modules, this package also ships IIFE scripts. The registe
 
 [`readBarcodes`](https://sec-ant.github.io/zxing-wasm/docs/functions/full.readBarcodes.html) accepts an image [`Blob`](https://developer.mozilla.org/docs/Web/API/Blob), image [`File`](https://developer.mozilla.org/docs/Web/API/File), [`ArrayBuffer`](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/ArrayBuffer), [`Uint8Array`](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Uint8Array), or an [`ImageData`](https://developer.mozilla.org/docs/Web/API/ImageData) as its first argument, and various options are supported in [`ReaderOptions`](https://sec-ant.github.io/zxing-wasm/docs/interfaces/full.ReaderOptions.html) as an optional second argument.
 
-The return result of this function is a `Promise` of an array of [`ReadResult`](https://sec-ant.github.io/zxing-wasm/docs/interfaces/full.ReadResult.html)s.
+The promise resolves to an array of [`ReadResult`](https://sec-ant.github.io/zxing-wasm/docs/interfaces/full.ReadResult.html) objects, or an empty array if no barcode is found.
 
 e.g.
 
@@ -235,9 +237,9 @@ console.log(imageDataReadResults[0].symbology); // QRCode
 
 ### [`writeBarcode`](https://sec-ant.github.io/zxing-wasm/docs/functions/full.writeBarcode.html)
 
-The first argument of [`writeBarcode`](https://sec-ant.github.io/zxing-wasm/docs/functions/full.writeBarcode.html) is a text string or an [`Uint8Array`](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Uint8Array) of bytes to be encoded, and the optional second argument [`WriterOptions`](https://sec-ant.github.io/zxing-wasm/docs/interfaces/full.WriterOptions.html) accepts several writer options.
+[`writeBarcode`](https://sec-ant.github.io/zxing-wasm/docs/functions/full.writeBarcode.html) accepts a string or a [`Uint8Array`](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Uint8Array) and optional [`WriterOptions`](https://sec-ant.github.io/zxing-wasm/docs/interfaces/full.WriterOptions.html).
 
-The return result of this function is a `Promise` of a [`WriteResult`](https://sec-ant.github.io/zxing-wasm/docs/interfaces/full.WriteResult.html).
+The promise resolves to a [`WriteResult`](https://sec-ant.github.io/zxing-wasm/docs/interfaces/full.WriteResult.html). If encoding fails, `image` is `null` and `error` describes the problem.
 
 e.g.
 
@@ -265,9 +267,9 @@ console.log(writeOutput.symbol); // { data: Uint8ClampedArray, width: number, he
 
 ### Serving via Web or CDN
 
-When using this package, a `.wasm` binary file needs to be served somewhere, so the runtime can fetch, compile and instantiate the WASM module. To provide a smooth development experience, the serve path is automatically assigned a [jsDelivr CDN](https://fastly.jsdelivr.net/npm/zxing-wasm/) URL upon build.
+By default, the package loads the matching `.wasm` file from [jsDelivr](https://fastly.jsdelivr.net/npm/zxing-wasm/).
 
-If you want to change the serve path to your own server or other CDNs, please use [`prepareZXingModule`](https://sec-ant.github.io/zxing-wasm/docs/functions/full.prepareZXingModule.html) and pass an [`overrides`](https://sec-ant.github.io/zxing-wasm/docs/interfaces/full.PrepareZXingModuleOptions.html#overrides) object with a custom defined [`locateFile`](https://emscripten.org/docs/api_reference/module.html?highlight=locatefile#Module.locateFile) function before reading or writing barcodes. `locateFile` is one of the [Emscripten `Module` attribute hooks](https://emscripten.org/docs/api_reference/module.html#affecting-execution) that can affect the code execution of the `Module` object during its lifecycle.
+To use your own server or another CDN, call [`prepareZXingModule`](https://sec-ant.github.io/zxing-wasm/docs/functions/full.prepareZXingModule.html) from the same entry point as `readBarcodes` or `writeBarcode` before the first call. Set [`locateFile`](https://emscripten.org/docs/api_reference/module.html?highlight=locatefile#Module.locateFile) in [`overrides`](https://sec-ant.github.io/zxing-wasm/docs/interfaces/full.PrepareZXingModuleOptions.html#overrides).
 
 e.g.
 
@@ -296,7 +298,7 @@ const writeOutput = await writeBarcode("Hello world!");
 
 > [!NOTE]
 >
-> The default jsDelivr CDN serve path is also achieved by overriding the custom `locateFile` function:
+> The default `locateFile` selects the binary for the current entry point:
 >
 > ```ts
 > const DEFAULT_MODULE_OVERRIDES: ZXingModuleOverrides = {
@@ -310,13 +312,13 @@ const writeOutput = await writeBarcode("Hello world!");
 > };
 > ```
 >
-> However, `overrides` is atomic. If you override other `Module` attributes, you _probably_ should also provide a `locateFile` function to ensure the `.wasm` file is fetched correctly.
+> Supplying `overrides` replaces the defaults. Include `locateFile` if you still need the CDN URL.
 
 ### Integrating in Non-Web Runtimes
 
-If you want to use this library in non-web runtimes (such as Node.js, Bun, Deno, etc.) without setting up a server, there are several possible approaches. Because API support can differ between runtime environments and versions, you may need to adapt these examples or choose alternative methods depending on your specific runtime’s capabilities. Below are some example configurations for Node.js.
+To load a local `.wasm` file without a server, choose one of these Node.js examples. For Bun or Deno, adapt the file and URL APIs as needed.
 
-1. **Use the [`Module.instantiateWasm`](https://emscripten.org/docs/api_reference/module.html?highligh=instantiateWasm#Module.instantiateWasm) API**
+1. **Use the [`Module.instantiateWasm`](https://emscripten.org/docs/api_reference/module.html#Module.instantiateWasm) API**
 
    ```ts
    import { readFileSync } from "node:fs";
@@ -408,9 +410,9 @@ If you want to use this library in non-web runtimes (such as Node.js, Bun, Deno,
 > [!NOTE]
 > To use this library in a WeChat mini program <img src="https://github.com/user-attachments/assets/7d8f3337-dd9c-43ec-aab4-8d4e72d32867" width="16" height="16">, there are several things to keep in mind:
 >
-> 1. Only the `zxing-wasm` import path is supported; `zxing-wasm/reader` or `zxing-wasm/writer` is not supported.
-> 2. Before using the library, you need to copy/move the `node_modules/zxing-wasm/dist/full/zxing_full.wasm` file into your project directory.
-> 3. You must use `prepareZXingModule` to configure how the `.wasm` file will be fetched, loaded, and compiled before calling `readBarcodes` or `writeBarcode`. This is mandatory, and you can do so with the following code:
+> 1. Import from `zxing-wasm`. Only the full build is supported.
+> 2. Copy `node_modules/zxing-wasm/dist/full/zxing_full.wasm` into your project.
+> 3. Before calling `readBarcodes` or `writeBarcode`, configure `WXWebAssembly` with the path to that copy:
 >
 >    ```typescript
 >    prepareZXingModule({
@@ -425,15 +427,13 @@ If you want to use this library in non-web runtimes (such as Node.js, Bun, Deno,
 >    });
 >    ```
 >
->    Note that WeChat mini programs use `WXWebAssembly` instead of the standard `WebAssembly`, and the first argument in `WXWebAssembly.instantiate` should point to the location where the `zxing_full.wasm` file was moved earlier.
->
-> 4. This library uses a bare minimum `Blob` polyfill in the mini program environment so that no errors will be thrown if you call `writeBarcode`. However, it's recommended to use a full-fledged `Blob` polyfill for not breaking other parts of your program.
+> 4. The Mini Program build includes a minimal `Blob` polyfill for `writeBarcode`. Use a full polyfill if your application needs other `Blob` methods.
 
 > [!IMPORTANT]
 >
-> Each version of this library has a unique corresponding `.wasm` file. If you choose to serve it yourself, please ensure that the `.wasm` file matches the version of the `zxing-wasm` library you are using. Otherwise, you may encounter unexpected errors.
+> When hosting the binary yourself, match both the package version and the entry point (`full`, `reader` or `writer`).
 
-For convenience, this library provides an exported `ZXING_WASM_VERSION` variable to indicate the resolved version of the `zxing-wasm` you are using:
+`ZXING_WASM_VERSION` gives the installed package version:
 
 ```ts
 import { ZXING_WASM_VERSION } from "zxing-wasm";
@@ -445,13 +445,13 @@ The commit hash of the `zxing-cpp` submodule is exported as `ZXING_CPP_COMMIT`:
 import { ZXING_CPP_COMMIT } from "zxing-wasm";
 ```
 
-The SHA-256 hash of the `.wasm` file (in hex format) is also exported as `ZXING_WASM_SHA256`, in case you want to make sure you are serving the exactly same file:
+`ZXING_WASM_SHA256` gives the SHA-256 digest of the corresponding `.wasm` file in hexadecimal:
 
 ```ts
 import { ZXING_WASM_SHA256 } from "zxing-wasm";
 ```
 
-To acquire the `.wasm` files for customized serving, in addition to finding them by searching in your `node_modules` folder, they can also be downloaded from CDNs like [jsDelivr](https://cdn.jsdelivr.net/npm/zxing-wasm@latest/dist/):
+Find the binaries in `node_modules/zxing-wasm/dist/` or download them from [jsDelivr](https://cdn.jsdelivr.net/npm/zxing-wasm@latest/dist/):
 
 - **`zxing_full.wasm`**:
 
@@ -473,7 +473,7 @@ To acquire the `.wasm` files for customized serving, in addition to finding them
 
 ## Controlling `.wasm` Instantiation Timing and Caching
 
-By default, the `.wasm` binary will not be fetched and instantiated until a `readBarcodes` or `writeBarcode` function is called. This behavior avoids unnecessary network requests and instantiation overhead if you decide to override the default `.wasm` serving path or other settings before using the library. Calling `prepareZXingModule` with `overrides` alone does not change this default behavior:
+By default, the first call to `readBarcodes` or `writeBarcode` loads and instantiates the module. Calling `prepareZXingModule` with `overrides` alone saves the configuration without loading the module:
 
 ```ts
 prepareZXingModule({
@@ -481,7 +481,7 @@ prepareZXingModule({
 }); // <-- returns void
 ```
 
-However, if you want to explicitly trigger the download and instantiation of the `.wasm` binary, you can set the [`fireImmediately`](https://sec-ant.github.io/zxing-wasm/docs/interfaces/full.PrepareZXingModuleOptions.html#fireimmediately) option to `true`. Doing so also causes `prepareZXingModule` to return a `Promise` that resolves to the underlying Emscripten module. This allows you to `await` the instantiation process:
+Set [`fireImmediately`](https://sec-ant.github.io/zxing-wasm/docs/interfaces/full.PrepareZXingModuleOptions.html#fireimmediately) to `true` to start loading immediately. `prepareZXingModule` then returns a promise that resolves to the Emscripten module:
 
 ```ts
 prepareZXingModule({
@@ -490,7 +490,7 @@ prepareZXingModule({
 }); // <-- returns a promise
 ```
 
-Because different `overrides` settings can influence how this library locates and instantiates the `.wasm` binary, the library performs an equality check on `overrides` to determine if the `.wasm` binary should be re-fetched and re-instantiated. By default, it is determined by a shallow comparison of the `overrides` object. If you prefer a different method of comparison, you can supply a custom [`equalityFn`](https://sec-ant.github.io/zxing-wasm/docs/interfaces/full.PrepareZXingModuleOptions.html#equalityfn):
+The module is reused when `overrides` match the cached settings. The default comparison is shallow. To customize it, pass [`equalityFn`](https://sec-ant.github.io/zxing-wasm/docs/interfaces/full.PrepareZXingModuleOptions.html#equalityfn):
 
 ```ts
 prepareZXingModule({
