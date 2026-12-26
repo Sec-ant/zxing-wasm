@@ -49,7 +49,7 @@ jobs:
 
       - name: Install Bencher CLI
         if: env.BENCHER_API_TOKEN != ''
-        uses: bencherdev/bencher@746882fea51c61324bde56756032c948a5ebe2a1 # main
+        uses: bencherdev/bencher@49b40af1b379656c9cf7e6f37be8df27c2b7e18e # main
 
       - name: Upload to Bencher (main)
         if: env.BENCHER_API_TOKEN != ''
@@ -93,7 +93,7 @@ jobs:
 
       - name: Install Bencher CLI
         if: env.BENCHER_API_TOKEN != ''
-        uses: bencherdev/bencher@746882fea51c61324bde56756032c948a5ebe2a1 # main
+        uses: bencherdev/bencher@49b40af1b379656c9cf7e6f37be8df27c2b7e18e # main
 
       # Fork PRs have no access to BENCHER_API_TOKEN, so this step is skipped
       # for them. The bench artifacts can still be uploaded for inspection.
