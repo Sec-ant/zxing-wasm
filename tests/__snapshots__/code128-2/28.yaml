@@ -11,11 +11,11 @@ fast:
     hasECI: false
     position:
       topLeft:
-        x: 31
-        y: 24
+        x: 32
+        y: 25
       topRight:
         x: 555
-        y: 24
+        y: 25
       bottomRight:
         x: 554
         y: 29
@@ -30,7 +30,7 @@ fast:
     sequenceSize: -1
     sequenceIndex: -1
     sequenceId: ""
-    lineCount: 6
+    lineCount: 5
     symbol:
       data: e3b0c44
       width: 0
@@ -58,10 +58,10 @@ fast:
         y: 17
       bottomRight:
         x: 24
-        y: 22
+        y: 21
       bottomLeft:
-        x: 548
-        y: 22
+        x: 547
+        y: 21
     rotation: 180
     orientation: 180
     isMirrored: false
@@ -70,7 +70,7 @@ fast:
     sequenceSize: -1
     sequenceIndex: -1
     sequenceId: ""
-    lineCount: 6
+    lineCount: 5
     symbol:
       data: e3b0c44
       width: 0
@@ -92,11 +92,11 @@ slow:
     hasECI: false
     position:
       topLeft:
-        x: 31
-        y: 24
+        x: 32
+        y: 25
       topRight:
         x: 555
-        y: 24
+        y: 25
       bottomRight:
         x: 554
         y: 29
@@ -111,7 +111,7 @@ slow:
     sequenceSize: -1
     sequenceIndex: -1
     sequenceId: ""
-    lineCount: 6
+    lineCount: 5
     symbol:
       data: e3b0c44
       width: 0
@@ -139,10 +139,10 @@ slow:
         y: 17
       bottomRight:
         x: 24
-        y: 22
+        y: 21
       bottomLeft:
-        x: 548
-        y: 22
+        x: 547
+        y: 21
     rotation: 180
     orientation: 180
     isMirrored: false
@@ -151,7 +151,7 @@ slow:
     sequenceSize: -1
     sequenceIndex: -1
     sequenceId: ""
-    lineCount: 6
+    lineCount: 5
     symbol:
       data: e3b0c44
       width: 0

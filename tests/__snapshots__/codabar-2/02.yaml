@@ -30,7 +30,7 @@ fast:
     sequenceSize: -1
     sequenceIndex: -1
     sequenceId: ""
-    lineCount: 7
+    lineCount: 8
     symbol:
       data: e3b0c44
       width: 0

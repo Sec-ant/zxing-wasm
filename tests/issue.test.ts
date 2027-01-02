@@ -49,6 +49,21 @@ describe("zxing/writer", async () => {
     ).resolves.not.toThrowError();
   });
 
+  test("gs1NoCheck allows a nonstandard GS1 data length", async () => {
+    // GS1 application identifier 01 normally requires a 14-digit GTIN.
+    const text = "[01]0123";
+    const format = "DataMatrix";
+    const checked = await writeBarcode(text, { format, options: "gs1" });
+    const unchecked = await writeBarcode(text, {
+      format,
+      options: "gs1,gs1NoCheck",
+    });
+
+    expect(checked.error).not.toBe("");
+    expect(unchecked.error).toBe("");
+    expect(unchecked.image).not.toBeNull();
+  });
+
   test("UTF-8 output respects quiet zones and rotation", async () => {
     const options = { format: "Code128", addQuietZones: false } as const;
     const plain = await writeBarcode("123456", options);

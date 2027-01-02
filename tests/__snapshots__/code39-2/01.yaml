@@ -99,10 +99,10 @@ slow:
         y: 46
       bottomRight:
         x: 397
-        y: 145
+        y: 146
       bottomLeft:
-        x: 31
-        y: 145
+        x: 32
+        y: 146
     rotation: 0
     orientation: 0
     isMirrored: false
@@ -111,7 +111,7 @@ slow:
     sequenceSize: -1
     sequenceIndex: -1
     sequenceId: ""
-    lineCount: 100
+    lineCount: 101
     symbol:
       data: e3b0c44
       width: 0
@@ -132,11 +132,11 @@ slow:
     hasECI: false
     position:
       topLeft:
-        x: 409
-        y: 20
+        x: 408
+        y: 19
       topRight:
         x: 43
-        y: 20
+        y: 19
       bottomRight:
         x: 39
         y: 119
@@ -151,7 +151,7 @@ slow:
     sequenceSize: -1
     sequenceIndex: -1
     sequenceId: ""
-    lineCount: 100
+    lineCount: 101
     symbol:
       data: e3b0c44
       width: 0

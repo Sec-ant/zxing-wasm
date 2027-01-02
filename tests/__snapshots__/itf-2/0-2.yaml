@@ -30,7 +30,7 @@ fast:
     sequenceSize: -1
     sequenceIndex: -1
     sequenceId: ""
-    lineCount: 16
+    lineCount: 18
     symbol:
       data: e3b0c44
       width: 0
@@ -70,7 +70,7 @@ fast:
     sequenceSize: -1
     sequenceIndex: -1
     sequenceId: ""
-    lineCount: 17
+    lineCount: 18
     symbol:
       data: e3b0c44
       width: 0

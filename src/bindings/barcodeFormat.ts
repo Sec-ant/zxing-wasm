@@ -404,9 +404,7 @@ export type ReadOutputBarcodeFormat = ReadableBarcodeFormat | "None";
  * Includes input formats (with aliases and HRI labels), output formats, and meta-formats.
  */
 export type LooseBarcodeFormat =
-  | ReadInputBarcodeFormat
-  | WriteInputBarcodeFormat
-  | ReadOutputBarcodeFormat;
+  ReadInputBarcodeFormat | WriteInputBarcodeFormat | ReadOutputBarcodeFormat;
 
 /**
  * Encodes a barcode format into the string representation accepted by the C++ parser.

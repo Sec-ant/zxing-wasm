@@ -97,13 +97,13 @@ fast:
         x: 235
         y: 208
       bottomRight:
-        x: 292
+        x: 293
         y: 234
       bottomLeft:
-        x: 267
+        x: 266
         y: 291
-    rotation: -66
-    orientation: -66
+    rotation: -65
+    orientation: -65
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]Q1"
@@ -258,13 +258,13 @@ slow:
         x: 235
         y: 208
       bottomRight:
-        x: 292
+        x: 293
         y: 234
       bottomLeft:
-        x: 267
+        x: 266
         y: 291
-    rotation: -66
-    orientation: -66
+    rotation: -65
+    orientation: -65
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]Q1"

@@ -12,15 +12,15 @@ fast:
     position:
       topLeft:
         x: 26
-        y: 27
-      topRight:
-        x: 174
         y: 26
+      topRight:
+        x: 175
+        y: 25
       bottomRight:
-        x: 173
+        x: 172
         y: 176
       bottomLeft:
-        x: 25
+        x: 26
         y: 176
     rotation: 0
     orientation: 0
@@ -58,7 +58,7 @@ fast:
         y: 174
       bottomRight:
         x: 27
-        y: 173
+        y: 172
       bottomLeft:
         x: 27
         y: 25
@@ -97,7 +97,7 @@ fast:
         x: 26
         y: 177
       bottomRight:
-        x: 27
+        x: 28
         y: 27
       bottomLeft:
         x: 175
@@ -131,17 +131,17 @@ fast:
     hasECI: false
     position:
       topLeft:
-        x: 27
+        x: 26
         y: 174
       topRight:
-        x: 26
-        y: 26
+        x: 25
+        y: 25
       bottomRight:
         x: 176
-        y: 27
+        y: 28
       bottomLeft:
         x: 176
-        y: 175
+        y: 174
     rotation: -90
     orientation: -90
     isMirrored: false
@@ -173,15 +173,15 @@ slow:
     position:
       topLeft:
         x: 26
-        y: 27
-      topRight:
-        x: 174
         y: 26
+      topRight:
+        x: 175
+        y: 25
       bottomRight:
-        x: 173
+        x: 172
         y: 176
       bottomLeft:
-        x: 25
+        x: 26
         y: 176
     rotation: 0
     orientation: 0
@@ -219,7 +219,7 @@ slow:
         y: 174
       bottomRight:
         x: 27
-        y: 173
+        y: 172
       bottomLeft:
         x: 27
         y: 25
@@ -258,7 +258,7 @@ slow:
         x: 26
         y: 177
       bottomRight:
-        x: 27
+        x: 28
         y: 27
       bottomLeft:
         x: 175
@@ -292,17 +292,17 @@ slow:
     hasECI: false
     position:
       topLeft:
-        x: 27
+        x: 26
         y: 174
       topRight:
-        x: 26
-        y: 26
+        x: 25
+        y: 25
       bottomRight:
         x: 176
-        y: 27
+        y: 28
       bottomLeft:
         x: 176
-        y: 175
+        y: 174
     rotation: -90
     orientation: -90
     isMirrored: false
