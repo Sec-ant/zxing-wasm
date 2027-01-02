@@ -12,13 +12,13 @@ fast:
     position:
       topLeft:
         x: 261
-        y: 292
+        y: 293
       topRight:
         x: 207
         y: 261
       bottomRight:
         x: 238
-        y: 206
+        y: 207
       bottomLeft:
         x: 293
         y: 238
@@ -51,13 +51,13 @@ fast:
     hasECI: false
     position:
       topLeft:
-        x: 208
+        x: 207
         y: 261
       topRight:
         x: 239
         y: 207
       bottomRight:
-        x: 294
+        x: 293
         y: 238
       bottomLeft:
         x: 262
@@ -98,7 +98,7 @@ fast:
         y: 239
       bottomRight:
         x: 262
-        y: 294
+        y: 293
       bottomLeft:
         x: 207
         y: 262
@@ -137,7 +137,7 @@ fast:
         x: 261
         y: 293
       bottomRight:
-        x: 206
+        x: 207
         y: 262
       bottomLeft:
         x: 238
@@ -173,13 +173,13 @@ slow:
     position:
       topLeft:
         x: 261
-        y: 292
+        y: 293
       topRight:
         x: 207
         y: 261
       bottomRight:
         x: 238
-        y: 206
+        y: 207
       bottomLeft:
         x: 293
         y: 238
@@ -212,13 +212,13 @@ slow:
     hasECI: false
     position:
       topLeft:
-        x: 208
+        x: 207
         y: 261
       topRight:
         x: 239
         y: 207
       bottomRight:
-        x: 294
+        x: 293
         y: 238
       bottomLeft:
         x: 262
@@ -259,7 +259,7 @@ slow:
         y: 239
       bottomRight:
         x: 262
-        y: 294
+        y: 293
       bottomLeft:
         x: 207
         y: 262
@@ -298,7 +298,7 @@ slow:
         x: 261
         y: 293
       bottomRight:
-        x: 206
+        x: 207
         y: 262
       bottomLeft:
         x: 238

@@ -132,8 +132,7 @@ Learn more:
         };
 
 type CachedValue<T extends ZXingModuleType = ZXingModuleType> =
-  | [ZXingModuleOverrides]
-  | [ZXingModuleOverrides, Promise<ZXingModule<T>>];
+  [ZXingModuleOverrides] | [ZXingModuleOverrides, Promise<ZXingModule<T>>];
 
 const __CACHE__ = new WeakMap<ZXingModuleFactory, CachedValue>();
 

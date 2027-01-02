@@ -37,7 +37,7 @@ slow:
     sequenceId: ""
     lineCount: 0
     symbol:
-      data: 86175ba
+      data: 91ca7ca
       width: 37
       height: 37
     extra: '{"DataMask":3,"UEC":0.00,"Version":"5","ECLevel":"M"}'
@@ -77,7 +77,7 @@ slow:
     sequenceId: ""
     lineCount: 0
     symbol:
-      data: 86175ba
+      data: 91ca7ca
       width: 37
       height: 37
     extra: '{"DataMask":3,"UEC":0.00,"Version":"5","ECLevel":"M"}'
@@ -117,7 +117,7 @@ slow:
     sequenceId: ""
     lineCount: 0
     symbol:
-      data: af4db2c
+      data: a1bf50f
       width: 37
       height: 37
     extra: '{"DataMask":3,"UEC":0.08,"Version":"5","ECLevel":"M"}'

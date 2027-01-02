@@ -1,16 +1,18 @@
 total: 26
-passAll: 14
-passSome: 17
+passAll: 11
+passSome: 16
 fast:
   "0":
-    failures: 12
+    failures: 14
     undetected:
-      total: 12
+      total: 14
       images:
         - 12649-4!.webp
         - 12649-5!.webp
         - 49634-2!f.webp
         - 49634-3!.webp
+        - 49658-4!.webp
+        - 49658-5!f.webp
         - 49658-6!f.webp
         - 49658-7!f.webp
         - 49658-8!.webp
@@ -20,14 +22,17 @@ fast:
         - 412449-4!.webp
         - 509689-3!.webp
   "180":
-    failures: 12
+    failures: 15
     undetected:
-      total: 12
+      total: 15
       images:
         - 12649-4!.webp
         - 12649-5!.webp
         - 49634-2!f.webp
         - 49634-3!.webp
+        - 49658-1.webp
+        - 49658-4!.webp
+        - 49658-5!f.webp
         - 49658-6!f.webp
         - 49658-7!f.webp
         - 49658-8!.webp
@@ -38,13 +43,14 @@ fast:
         - 509689-3!.webp
 slow:
   "0":
-    failures: 9
+    failures: 10
     undetected:
-      total: 9
+      total: 10
       images:
         - 12649-4!.webp
         - 12649-5!.webp
         - 49634-3!.webp
+        - 49658-4!.webp
         - 49658-8!.webp
         - 49658-9!.webp
         - 49658-a!.webp
@@ -52,13 +58,14 @@ slow:
         - 412449-4!.webp
         - 509689-3!.webp
   "180":
-    failures: 9
+    failures: 10
     undetected:
-      total: 9
+      total: 10
       images:
         - 12649-4!.webp
         - 12649-5!.webp
         - 49634-3!.webp
+        - 49658-4!.webp
         - 49658-8!.webp
         - 49658-9!.webp
         - 49658-a!.webp

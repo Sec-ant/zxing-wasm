@@ -17,7 +17,7 @@ fast:
         x: 269
         y: 39
       bottomRight:
-        x: 268
+        x: 269
         y: 275
       bottomLeft:
         x: 34
@@ -58,7 +58,7 @@ fast:
         y: 269
       bottomRight:
         x: 25
-        y: 268
+        y: 269
       bottomLeft:
         x: 26
         y: 34
@@ -97,7 +97,7 @@ fast:
         x: 31
         y: 261
       bottomRight:
-        x: 32
+        x: 31
         y: 25
       bottomLeft:
         x: 266
@@ -138,7 +138,7 @@ fast:
         y: 31
       bottomRight:
         x: 275
-        y: 32
+        y: 31
       bottomLeft:
         x: 274
         y: 266
@@ -178,7 +178,7 @@ slow:
         x: 269
         y: 39
       bottomRight:
-        x: 268
+        x: 269
         y: 275
       bottomLeft:
         x: 34
@@ -219,7 +219,7 @@ slow:
         y: 269
       bottomRight:
         x: 25
-        y: 268
+        y: 269
       bottomLeft:
         x: 26
         y: 34
@@ -258,7 +258,7 @@ slow:
         x: 31
         y: 261
       bottomRight:
-        x: 32
+        x: 31
         y: 25
       bottomLeft:
         x: 266
@@ -299,7 +299,7 @@ slow:
         y: 31
       bottomRight:
         x: 275
-        y: 32
+        y: 31
       bottomLeft:
         x: 274
         y: 266

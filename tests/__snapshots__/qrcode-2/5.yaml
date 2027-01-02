@@ -57,13 +57,13 @@ fast:
         x: 67
         y: 72
       bottomRight:
-        x: 17
-        y: 72
+        x: 19
+        y: 70
       bottomLeft:
         x: 19
         y: 22
-    rotation: 92
-    orientation: 92
+    rotation: 91
+    orientation: 91
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]Q1"
@@ -72,10 +72,10 @@ fast:
     sequenceId: ""
     lineCount: 0
     symbol:
-      data: 1a2a89a
+      data: "0e13665"
       width: 21
       height: 21
-    extra: '{"DataMask":2,"UEC":0.69,"Version":"1","ECLevel":"Q"}'
+    extra: '{"DataMask":2,"UEC":1.00,"Version":"1","ECLevel":"Q"}'
     version: "1"
     readerInit: false
     ecLevel: Q
@@ -97,13 +97,13 @@ fast:
         x: 116
         y: 67
       bottomRight:
-        x: 116
-        y: 17
+        x: 118
+        y: 19
       bottomLeft:
         x: 166
-        y: 20
-    rotation: -177
-    orientation: -177
+        y: 19
+    rotation: -179
+    orientation: -179
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]Q1"
@@ -112,10 +112,10 @@ fast:
     sequenceId: ""
     lineCount: 0
     symbol:
-      data: 1a2a89a
+      data: "0e13665"
       width: 21
       height: 21
-    extra: '{"DataMask":2,"UEC":0.69,"Version":"1","ECLevel":"Q"}'
+    extra: '{"DataMask":2,"UEC":1.00,"Version":"1","ECLevel":"Q"}'
     version: "1"
     readerInit: false
     ecLevel: Q
@@ -135,15 +135,15 @@ fast:
         y: 166
       topRight:
         x: 20
-        y: 116
+        y: 117
       bottomRight:
-        x: 70
-        y: 116
+        x: 68
+        y: 117
       bottomLeft:
-        x: 67
+        x: 68
         y: 166
-    rotation: -87
-    orientation: -87
+    rotation: -89
+    orientation: -89
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]Q1"
@@ -152,10 +152,10 @@ fast:
     sequenceId: ""
     lineCount: 0
     symbol:
-      data: db67722
+      data: "0e13665"
       width: 21
       height: 21
-    extra: '{"DataMask":2,"UEC":0.53,"Version":"1","ECLevel":"Q"}'
+    extra: '{"DataMask":2,"UEC":1.00,"Version":"1","ECLevel":"Q"}'
     version: "1"
     readerInit: false
     ecLevel: Q
@@ -218,13 +218,13 @@ slow:
         x: 67
         y: 72
       bottomRight:
-        x: 17
-        y: 72
+        x: 19
+        y: 70
       bottomLeft:
         x: 19
         y: 22
-    rotation: 92
-    orientation: 92
+    rotation: 91
+    orientation: 91
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]Q1"
@@ -233,10 +233,10 @@ slow:
     sequenceId: ""
     lineCount: 0
     symbol:
-      data: 1a2a89a
+      data: "0e13665"
       width: 21
       height: 21
-    extra: '{"DataMask":2,"UEC":0.69,"Version":"1","ECLevel":"Q"}'
+    extra: '{"DataMask":2,"UEC":1.00,"Version":"1","ECLevel":"Q"}'
     version: "1"
     readerInit: false
     ecLevel: Q
@@ -258,13 +258,13 @@ slow:
         x: 116
         y: 67
       bottomRight:
-        x: 116
-        y: 17
+        x: 118
+        y: 19
       bottomLeft:
         x: 166
-        y: 20
-    rotation: -177
-    orientation: -177
+        y: 19
+    rotation: -179
+    orientation: -179
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]Q1"
@@ -273,10 +273,10 @@ slow:
     sequenceId: ""
     lineCount: 0
     symbol:
-      data: 1a2a89a
+      data: "0e13665"
       width: 21
       height: 21
-    extra: '{"DataMask":2,"UEC":0.69,"Version":"1","ECLevel":"Q"}'
+    extra: '{"DataMask":2,"UEC":1.00,"Version":"1","ECLevel":"Q"}'
     version: "1"
     readerInit: false
     ecLevel: Q
@@ -296,15 +296,15 @@ slow:
         y: 166
       topRight:
         x: 20
-        y: 116
+        y: 117
       bottomRight:
-        x: 70
-        y: 116
+        x: 68
+        y: 117
       bottomLeft:
-        x: 67
+        x: 68
         y: 166
-    rotation: -87
-    orientation: -87
+    rotation: -89
+    orientation: -89
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]Q1"
@@ -313,10 +313,10 @@ slow:
     sequenceId: ""
     lineCount: 0
     symbol:
-      data: db67722
+      data: "0e13665"
       width: 21
       height: 21
-    extra: '{"DataMask":2,"UEC":0.53,"Version":"1","ECLevel":"Q"}'
+    extra: '{"DataMask":2,"UEC":1.00,"Version":"1","ECLevel":"Q"}'
     version: "1"
     readerInit: false
     ecLevel: Q

@@ -97,7 +97,7 @@ fast:
         x: 13
         y: 207
       bottomRight:
-        x: 12
+        x: 13
         y: 12
       bottomLeft:
         x: 206
@@ -112,7 +112,7 @@ fast:
     sequenceId: ""
     lineCount: 0
     symbol:
-      data: b42ee15
+      data: aea41ec
       width: 53
       height: 53
     extra: '{"DataMask":2,"UEC":0.08,"Version":"9","ECLevel":"H"}'
@@ -258,7 +258,7 @@ slow:
         x: 13
         y: 207
       bottomRight:
-        x: 12
+        x: 13
         y: 12
       bottomLeft:
         x: 206
@@ -273,7 +273,7 @@ slow:
     sequenceId: ""
     lineCount: 0
     symbol:
-      data: b42ee15
+      data: aea41ec
       width: 53
       height: 53
     extra: '{"DataMask":2,"UEC":0.08,"Version":"9","ECLevel":"H"}'

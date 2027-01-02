@@ -12,7 +12,7 @@ fast:
     position:
       topLeft:
         x: 262
-        y: 293
+        y: 292
       topRight:
         x: 207
         y: 261
@@ -22,8 +22,8 @@ fast:
       bottomLeft:
         x: 292
         y: 237
-    rotation: -150
-    orientation: -150
+    rotation: -151
+    orientation: -151
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]Q1"
@@ -92,7 +92,7 @@ fast:
     position:
       topLeft:
         x: 238
-        y: 207
+        y: 208
       topRight:
         x: 293
         y: 239
@@ -102,8 +102,8 @@ fast:
       bottomLeft:
         x: 208
         y: 263
-    rotation: 30
-    orientation: 30
+    rotation: 29
+    orientation: 29
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]Q1"
@@ -131,19 +131,19 @@ fast:
     hasECI: false
     position:
       topLeft:
-        x: 293
+        x: 292
         y: 238
       topRight:
         x: 261
         y: 293
       bottomRight:
-        x: 207
-        y: 262
+        x: 206
+        y: 263
       bottomLeft:
         x: 237
         y: 208
-    rotation: 120
-    orientation: 120
+    rotation: 119
+    orientation: 119
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]Q1"
@@ -173,7 +173,7 @@ slow:
     position:
       topLeft:
         x: 262
-        y: 293
+        y: 292
       topRight:
         x: 207
         y: 261
@@ -183,8 +183,8 @@ slow:
       bottomLeft:
         x: 292
         y: 237
-    rotation: -150
-    orientation: -150
+    rotation: -151
+    orientation: -151
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]Q1"
@@ -253,7 +253,7 @@ slow:
     position:
       topLeft:
         x: 238
-        y: 207
+        y: 208
       topRight:
         x: 293
         y: 239
@@ -263,8 +263,8 @@ slow:
       bottomLeft:
         x: 208
         y: 263
-    rotation: 30
-    orientation: 30
+    rotation: 29
+    orientation: 29
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]Q1"
@@ -292,19 +292,19 @@ slow:
     hasECI: false
     position:
       topLeft:
-        x: 293
+        x: 292
         y: 238
       topRight:
         x: 261
         y: 293
       bottomRight:
-        x: 207
-        y: 262
+        x: 206
+        y: 263
       bottomLeft:
         x: 237
         y: 208
-    rotation: 120
-    orientation: 120
+    rotation: 119
+    orientation: 119
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]Q1"

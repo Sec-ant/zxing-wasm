@@ -11,19 +11,19 @@ fast:
     hasECI: false
     position:
       topLeft:
-        x: 9
+        x: 10
         y: 7
       topRight:
         x: 91
         y: 9
       bottomRight:
-        x: 88
-        y: 90
+        x: 89
+        y: 91
       bottomLeft:
         x: 9
         y: 88
-    rotation: 1
-    orientation: 1
+    rotation: 2
+    orientation: 2
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]Q1"
@@ -52,18 +52,18 @@ fast:
     position:
       topLeft:
         x: 92
-        y: 9
+        y: 10
       topRight:
         x: 90
         y: 91
       bottomRight:
-        x: 9
-        y: 88
+        x: 8
+        y: 89
       bottomLeft:
         x: 11
         y: 9
-    rotation: 91
-    orientation: 91
+    rotation: 92
+    orientation: 92
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]Q1"
@@ -91,19 +91,19 @@ fast:
     hasECI: false
     position:
       topLeft:
-        x: 91
+        x: 90
         y: 92
       topRight:
         x: 9
         y: 90
       bottomRight:
-        x: 12
-        y: 9
+        x: 11
+        y: 7
       bottomLeft:
         x: 91
         y: 11
-    rotation: -179
-    orientation: -179
+    rotation: -178
+    orientation: -178
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]Q1"
@@ -132,18 +132,18 @@ fast:
     position:
       topLeft:
         x: 7
-        y: 91
+        y: 90
       topRight:
         x: 9
         y: 9
       bottomRight:
-        x: 90
-        y: 12
+        x: 92
+        y: 11
       bottomLeft:
         x: 88
         y: 91
-    rotation: -89
-    orientation: -89
+    rotation: -88
+    orientation: -88
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]Q1"
@@ -172,19 +172,19 @@ slow:
     hasECI: false
     position:
       topLeft:
-        x: 9
+        x: 10
         y: 7
       topRight:
         x: 91
         y: 9
       bottomRight:
-        x: 88
-        y: 90
+        x: 89
+        y: 91
       bottomLeft:
         x: 9
         y: 88
-    rotation: 1
-    orientation: 1
+    rotation: 2
+    orientation: 2
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]Q1"
@@ -213,18 +213,18 @@ slow:
     position:
       topLeft:
         x: 92
-        y: 9
+        y: 10
       topRight:
         x: 90
         y: 91
       bottomRight:
-        x: 9
-        y: 88
+        x: 8
+        y: 89
       bottomLeft:
         x: 11
         y: 9
-    rotation: 91
-    orientation: 91
+    rotation: 92
+    orientation: 92
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]Q1"
@@ -252,19 +252,19 @@ slow:
     hasECI: false
     position:
       topLeft:
-        x: 91
+        x: 90
         y: 92
       topRight:
         x: 9
         y: 90
       bottomRight:
-        x: 12
-        y: 9
+        x: 11
+        y: 7
       bottomLeft:
         x: 91
         y: 11
-    rotation: -179
-    orientation: -179
+    rotation: -178
+    orientation: -178
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]Q1"
@@ -293,18 +293,18 @@ slow:
     position:
       topLeft:
         x: 7
-        y: 91
+        y: 90
       topRight:
         x: 9
         y: 9
       bottomRight:
-        x: 90
-        y: 12
+        x: 92
+        y: 11
       bottomLeft:
         x: 88
         y: 91
-    rotation: -89
-    orientation: -89
+    rotation: -88
+    orientation: -88
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]Q1"

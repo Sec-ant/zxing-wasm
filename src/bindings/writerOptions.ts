@@ -80,6 +80,7 @@ export interface WriterOptions
    * Known keys used by `CreatorOptions` in the C++ backend:
    * - `eci`: (string/integer) Specifies ECI designator.
    * - `gs1`: (boolean) Enables GS1 encoding.
+   * - `gs1NoCheck`: (boolean) Disables GS1 data validation when `gs1` is enabled.
    * - `readerInit`: (boolean) Sets reader-initialization / programming mode.
    * - `forceSquare`: (boolean) Only consider square symbol versions.
    *   Supported only for the `DataMatrix` format.

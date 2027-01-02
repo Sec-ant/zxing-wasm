@@ -17,13 +17,13 @@ fast:
         x: 73
         y: 7
       bottomRight:
-        x: 90
-        y: 65
+        x: 89
+        y: 64
       bottomLeft:
         x: 6
         y: 70
-    rotation: -3
-    orientation: -3
+    rotation: -4
+    orientation: -4
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]Q1"
@@ -57,13 +57,13 @@ fast:
         x: 68
         y: 73
       bottomRight:
-        x: 10
-        y: 90
+        x: 12
+        y: 89
       bottomLeft:
-        x: 5
-        y: 6
-    rotation: 87
-    orientation: 87
+        x: 4
+        y: 5
+    rotation: 85
+    orientation: 85
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]Q1"
@@ -97,13 +97,13 @@ fast:
         x: 22
         y: 68
       bottomRight:
-        x: 5
-        y: 10
+        x: 6
+        y: 12
       bottomLeft:
         x: 89
-        y: 5
-    rotation: 177
-    orientation: 177
+        y: 4
+    rotation: 175
+    orientation: 175
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]Q1"
@@ -137,13 +137,13 @@ fast:
         x: 7
         y: 22
       bottomRight:
-        x: 65
-        y: 5
+        x: 63
+        y: 6
       bottomLeft:
-        x: 70
+        x: 71
         y: 89
-    rotation: -93
-    orientation: -93
+    rotation: -95
+    orientation: -95
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]Q1"
@@ -178,13 +178,13 @@ slow:
         x: 73
         y: 7
       bottomRight:
-        x: 90
-        y: 65
+        x: 89
+        y: 64
       bottomLeft:
         x: 6
         y: 70
-    rotation: -3
-    orientation: -3
+    rotation: -4
+    orientation: -4
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]Q1"
@@ -218,13 +218,13 @@ slow:
         x: 68
         y: 73
       bottomRight:
-        x: 10
-        y: 90
+        x: 12
+        y: 89
       bottomLeft:
-        x: 5
-        y: 6
-    rotation: 87
-    orientation: 87
+        x: 4
+        y: 5
+    rotation: 85
+    orientation: 85
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]Q1"
@@ -258,13 +258,13 @@ slow:
         x: 22
         y: 68
       bottomRight:
-        x: 5
-        y: 10
+        x: 6
+        y: 12
       bottomLeft:
         x: 89
-        y: 5
-    rotation: 177
-    orientation: 177
+        y: 4
+    rotation: 175
+    orientation: 175
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]Q1"
@@ -298,13 +298,13 @@ slow:
         x: 7
         y: 22
       bottomRight:
-        x: 65
-        y: 5
+        x: 63
+        y: 6
       bottomLeft:
-        x: 70
+        x: 71
         y: 89
-    rotation: -93
-    orientation: -93
+    rotation: -95
+    orientation: -95
     isMirrored: false
     isInverted: false
     symbologyIdentifier: "]Q1"
