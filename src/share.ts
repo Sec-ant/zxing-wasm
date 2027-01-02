@@ -262,6 +262,13 @@ export function prepareZXingModuleWithFactory<T extends ZXingModuleType>(
     }) as Promise<ZXingModule<T>>;
     // cache the overrides and the promise
     __CACHE__.set(zxingModuleFactory, [resolvedOverrides, modulePromise]);
+    // drop a failed instantiation but keep the overrides, so that the next call
+    // tries again instead of failing until the cache is purged
+    modulePromise.catch(() => {
+      if (__CACHE__.get(zxingModuleFactory)?.[1] === modulePromise) {
+        __CACHE__.set(zxingModuleFactory, [resolvedOverrides]);
+      }
+    });
     // and return the promise
     return modulePromise;
   }

@@ -74,3 +74,29 @@ test("official instantiateWasm hook supports asynchronous initialization", async
   expect(module.HEAPU8.byteLength).toBeGreaterThan(bytes.length);
   expect(fetch).not.toHaveBeenCalled();
 });
+
+test("a failed load is tried again with the same overrides", async () => {
+  const fetch = vi.fn(
+    async () =>
+      new Response(binary, { headers: { "Content-Type": "application/wasm" } }),
+  );
+  // the loader falls back to a second request when streaming fails
+  fetch.mockRejectedValueOnce(new TypeError("Failed to fetch"));
+  fetch.mockRejectedValueOnce(new TypeError("Failed to fetch"));
+  vi.stubGlobal("fetch", fetch);
+  prepareZXingModule({
+    overrides: {
+      locateFile: () => "https://example.test/reader.wasm",
+      printErr: () => {},
+    },
+  });
+  await expect(
+    prepareZXingModule({ fireImmediately: true }),
+  ).rejects.toBeInstanceOf(WebAssembly.RuntimeError);
+  const module = await prepareZXingModule({ fireImmediately: true });
+  expect(module.HEAPU8.byteLength).toBeGreaterThan(bytes.length);
+  expect(fetch).toHaveBeenLastCalledWith(
+    "https://example.test/reader.wasm",
+    expect.anything(),
+  );
+});
