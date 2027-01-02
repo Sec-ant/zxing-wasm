@@ -1,5 +1,11 @@
 # zxing-wasm
 
+## 3.1.10
+
+### Patch Changes
+
+- 28dd453: Try again after a failed module load. `prepareZXingModule` kept the rejected promise in its cache, so one failed `.wasm` download made every later `readBarcodes` and `writeBarcode` call fail until `purgeZXingModule` was called.
+
 ## 3.1.9
 
 ### Patch Changes
